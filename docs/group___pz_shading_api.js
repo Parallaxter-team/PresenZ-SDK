@@ -5,7 +5,7 @@ var group___pz_shading_api =
       [ "dDdx", "struct_presen_z_1_1_shading_1_1v5__0_1_1_pz_bend_ray.html#a736153c8076e6040f9703e238e5b987c", null ],
       [ "dDdy", "struct_presen_z_1_1_shading_1_1v5__0_1_1_pz_bend_ray.html#aeb84bfd699fd4a7c535d38f19449e6b4", null ],
       [ "dir", "struct_presen_z_1_1_shading_1_1v5__0_1_1_pz_bend_ray.html#a7d4ae5b50b35b0b0e860ffe3192b05da", null ],
-      [ "isStereoScopic", "struct_presen_z_1_1_shading_1_1v5__0_1_1_pz_bend_ray.html#a25d24f3fc254ac9d7f43b9be22fadd34", null ],
+      [ "valid", "struct_presen_z_1_1_shading_1_1v5__0_1_1_pz_bend_ray.html#a28e3c179a86f337095088b3ca02a2b2a", null ],
       [ "wHitDistance", "struct_presen_z_1_1_shading_1_1v5__0_1_1_pz_bend_ray.html#ab44f0a3b38724b93889067c8dc6e9469", null ]
     ] ],
     [ "PzBendRayEx", "struct_presen_z_1_1_shading_1_1v5__0_1_1_pz_bend_ray_ex.html", [
@@ -17,6 +17,7 @@ var group___pz_shading_api =
     [ "PzDistanceFromCamera", "group___pz_shading_api.html#ga1e99bb03e88c6affaf328c05cfbdea08", null ],
     [ "PzGetBendRayRenderPhase", "group___pz_shading_api.html#ga522e96689c711b176f4746584cabf140", null ],
     [ "PzGetBendRayRenderPhase", "group___pz_shading_api.html#gadb5a3e1d515caf2ab1688c82588a5894", null ],
+    [ "PzGetBendRayRenderPhase", "group___pz_shading_api.html#gaa491cf53a320cd86d66c5ca90e62e4fc", null ],
     [ "PzGetBendRayRenderPhase", "group___pz_shading_api.html#ga9a10ffb1a165223f8d0bbca148160306", null ],
     [ "PzGetBendRayRenderPhase", "group___pz_shading_api.html#ga912fcf8b7c785ab9694088699ea26fe8", null ],
     [ "PzGetBestCameraWSPosition", "group___pz_shading_api.html#ga68ddb9e076ae6fec33b50e3ae245142e", null ],
@@ -29,6 +30,7 @@ var group___pz_shading_api =
     [ "PzGetXYInPixelPosition", "group___pz_shading_api.html#ga5414e03628523cb82f83ea25de2a4797", null ],
     [ "PzIsTransparent", "group___pz_shading_api.html#gad4b6c7df33253da82437ec1be88f6f63", null ],
     [ "PzIsValidEvaluation", "group___pz_shading_api.html#gaaf3dc36dbde17e31135afc1c646c919b", null ],
+    [ "PzIsValidEyeEvaluation", "group___pz_shading_api.html#gaf921fe7f9ff26b4eab759e96e7d633d4", null ],
     [ "PzResetPixel", "group___pz_shading_api.html#ga61023fc599817649f11c905f66030e22", null ],
     [ "PzShouldProbe", "group___pz_shading_api.html#ga9922af7ea6cfc74677115036976e0e50", null ],
     [ "PzShouldShade", "group___pz_shading_api.html#ga8be962a3456154722009774be47f9834", null ]

@@ -41,6 +41,9 @@ using namespace PRESENZ_VERSION_NS;
 namespace PresenZ {
 namespace DetectSample {
 namespace PRESENZ_VERSION_NS {
+
+    typedef struct PzDetectDataStructureStorage        PzDetectDataStructureStorage;
+
     ///\brief RayTestResult is a simplistic structure that holds the 3D hitpoint of the ray, the normal at that point, and the total distance of the ray.
     struct RayTestResult
     {
@@ -155,6 +158,58 @@ namespace PRESENZ_VERSION_NS {
     presenz_plugin_sdk_EXPORT void PzMatchSampleIndex(PzDetectSample& sample, const NozPoint& rayOriginWorldPos);
 
 
+    /**
+     * @brief Creates a detect storage container.
+     *
+     * The storage owns an internal list/arena of records per pixel.
+     * @count is for memory reservation. It's usually the maximum number of records per pixel,
+     * but you can have several depths, it can be higher. The storage with grow as needed,
+     * but providing a good initial count can minimize reallocations and thread locking.
+     * This function is thread-safe and can be called concurrently by multiple threads to add records.
+     *
+     * @param[out] outStorage  Receives the newly created storage handle. Must not be NULL.
+     * @param[in]  count       Expected number of records.
+     * @return PZ_OK on success, error otherwise.
+     */
+    presenz_plugin_sdk_EXPORT
+       PzResult PzCreateStorage(PzDetectDataStructureStorage** outStorage, uint32_t count);
+
+
+    /**
+     * @brief Re-use a detect-record storage container.
+     *
+     * It will re-use the storage without redoing any memory allocation.
+     *
+     * @param[out] storage     the storage handle. Must not be NULL.
+     * @return PZ_OK on success, error otherwise.
+     */
+    presenz_plugin_sdk_EXPORT
+        PzResult PzReassignStorage(PzDetectDataStructureStorage* storage);
+
+    /**
+     * @brief Destroys a storage and frees all owned records.
+     *
+     * @param[in] storage  Storage to destroy (NULL is allowed and is a no-op).
+     * @return PZ_OK on success.
+     */
+    presenz_plugin_sdk_EXPORT
+        PzResult PzDestroyStorage(PzDetectDataStructureStorage* storage);
+
+    /**
+    * @brief Adds the current builder state as a sample into a storage.
+    *
+    * The builder’s contents are copied into @p storage’s internal list.
+    * The builder remains valid; reuse it after @ref PzResetSampleBuilder.
+    *
+    * @param[in,out] storage  Target storage. Must not be NULL.
+    * @param[in]     record   Source record.
+    * @return PZ_OK on success.
+    */
+    presenz_plugin_sdk_EXPORT
+        PzResult PzAddSampleToStorage(PzDetectDataStructureStorage* storage, const SaveDataStructure& record);
+
+    presenz_plugin_sdk_EXPORT
+        PzResult PzFlushStorage(PzDetectDataStructureStorage* storage);
 
     presenz_plugin_sdk_EXPORT NozPoint PzGetScanCam(int i);
 /// \}	

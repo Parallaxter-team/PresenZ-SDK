@@ -7,6 +7,16 @@
 #define __PZ_CONSTANTS_H__
 
 namespace PresenZ {
+
+    typedef enum PzResult {
+        PZ_OK = 0,
+        PZ_ERR_INVALID_ARGUMENT,
+        PZ_ERR_OUT_OF_MEMORY,
+        PZ_ERR_INTERNAL,
+        PZ_ERR_BUFFER_TOO_SMALL,
+        PZ_ERR_NOT_READY
+    } PzResult;
+
     namespace Logger {
         namespace PRESENZ_VERSION_NS {
             /// @brief Severity log levels for each log line
@@ -90,6 +100,14 @@ namespace PresenZ {
                 /// render right eye
                 RC_Right = 2
             };
+
+            enum StereoMode
+            {
+                All = 0, // Render all objects
+                Tagged_Only = 1, // Render only tagged objects for the right eye
+                Non_Tagged_Only = 2 // Render only non-tagged objects for the right eye
+            };
+
             ///@brief Phase defines the rendering phase. 
             ///PresenZ renders in two phases. The first phase is the Detect Phase which determines in which directions we can see.
             ///The second phase is the Render Phase which actually renders the shaders and materials.

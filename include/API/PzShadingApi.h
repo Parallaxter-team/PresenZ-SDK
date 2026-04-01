@@ -28,7 +28,7 @@ namespace PRESENZ_VERSION_NS {
 	/// \brief PzBendRay is a structure representing a bend ray. 
     struct PzBendRay {
         
-        inline PzBendRay() : wHitDistance(0.0), isStereoScopic(false) {}
+        inline PzBendRay() : wHitDistance(0.0), valid(false) {}
 		/// world space ray direction
         NozVector dir;  
 		/// world space ray direction derivatives with respect to x
@@ -37,8 +37,8 @@ namespace PRESENZ_VERSION_NS {
         NozVector dDdy; 
         /// world space distance from the specularPoint to the hitPoint 
         double wHitDistance;
-		/// can be computed for the other eye.
-        bool isStereoScopic;  
+		/// can be computed.
+        bool valid;  
     };
 
     /// \brief Get a ray bent from  the specular point to override the shading context.
@@ -60,6 +60,23 @@ namespace PRESENZ_VERSION_NS {
         const NozVector & bestCamWsPos
         );
 
+    /// \brief Get a ray bent from  the specular point to override the shading context.
+    /// @param[in] GNormal The geometric normal of the hitpoint in current sample space coordinates. (see PzSetSampleSpace(Space renderSpace)).
+    /// @param[in] normal The normal of the hitpoint in current sample space coordinates. (see PzSetSampleSpace(Space renderSpace)).
+    /// @param[in] CameraDir The direction of the camera in current sample space coordinates. (see PzSetSampleSpace(Space renderSpace)).
+    /// @param[in] hitPoint the hitpoint (shading point) in current sample space coordinates. (see PzSetSampleSpace(Space renderSpace)).
+    /// @param[in] hitDistance Distance between the ray origin (the camera) and the current shading point.
+    /// @param[in] bestCamWsPos The best camera in world position. Is acquired with PzGetBestCameraWSPosition(const int& pixelX, const int& pixelY).
+    /// @return the bent ray for the respective eye.
+    presenz_plugin_sdk_EXPORT PzBendRay PzGetBendRayRenderPhase(
+        const NozVector& GNormal,
+        const NozVector& normal,
+        const NozVector& CameraDir,
+        const NozPoint& hitPoint,
+        const double& hitDistance,
+        const NozVector& bestCamWsPos
+    );
+
     /// \brief Get a ray bent from  the specular point to override the shading context. The bestCamWsPos parameter is computed internally.
     /// @param[in] eye The current eye we are rendering for.
     /// @param[in] GNormal The geometric normal of the hitpoint in current sample space coordinates. (see PzSetSampleSpace(Space renderSpace)).
@@ -80,7 +97,6 @@ namespace PRESENZ_VERSION_NS {
         const int& pixelX, 
         const int& pixelY
     );
-
 
     /// \brief Get a ray bent from  the specular point to override the shading context.
     /// @param[in] gNormal The geometric normal of the hitpoint in current sample space coordinates. (see PzSetSampleSpace(Space renderSpace)).
@@ -176,6 +192,11 @@ namespace PRESENZ_VERSION_NS {
     /// @param[in] isVolumetric Set to true if the current shaded object is a volumetric.
     /// @return True or false depending if the object need to be evaluated. If not, the computed sample should be RGBA(0,0,0,0).
     presenz_plugin_sdk_EXPORT bool PzIsValidEvaluation(const int &pixelX, const int &pixelY, const double &hitDistance, bool isChaotic = false, bool isVolumetric = false);
+
+    /// \brief Query PresenZ to know if the current location should be shaded.
+    /// @param[in] prz_tag_stereo Set to true if the current shaded object is tagged for "stereo"
+    /// @return True or false depending if the object need to be evaluated. If not, the computed sample should be RGBA(0,0,0,0).
+    presenz_plugin_sdk_EXPORT bool PzIsValidEyeEvaluation(bool prz_tag_stereo = false);
 
     /// \brief Get the X/Y position in [0,1[ inside the rendered pixel.
     /// @param[in] pixelX X coordinate of the pixel (rendered, like PzIsValidEvaluation).

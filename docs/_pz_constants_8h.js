@@ -1,5 +1,6 @@
 var _pz_constants_8h =
 [
+    [ "PzResult", "_pz_constants_8h.html#a9871e0b2a6ac09eac7cd1c57ff0a995c", null ],
     [ "AOVType", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fd", [
       [ "BOOL", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fdae663dbb8f8244e122acb5bd6b2c216e1", null ],
       [ "INT", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fdafd5a5f51ce25953f3db2c7e93eb7864a", null ],
@@ -73,6 +74,14 @@ var _pz_constants_8h =
       [ "PT_vertical", "_pz_constants_8h.html#a797e8f0ee9ab4aad21b8a9ea23c5f457acf64a7a93c17e0fb483f1256a33e13f9", null ],
       [ "PT_callback", "_pz_constants_8h.html#a797e8f0ee9ab4aad21b8a9ea23c5f457acaf60b4e231ce8756cb9b57c064a3a95", null ]
     ] ],
+    [ "PzResult", "_pz_constants_8h.html#abedd46054ca64684c9af1a67f09dee43", [
+      [ "PZ_OK", "_pz_constants_8h.html#abedd46054ca64684c9af1a67f09dee43aa2e0061c6770295ad23b568d4cec1d83", null ],
+      [ "PZ_ERR_INVALID_ARGUMENT", "_pz_constants_8h.html#abedd46054ca64684c9af1a67f09dee43a745aa80e1c7e995f2be912f368cf8864", null ],
+      [ "PZ_ERR_OUT_OF_MEMORY", "_pz_constants_8h.html#abedd46054ca64684c9af1a67f09dee43a27fca8f5be4f02a8eb0aa05159864423", null ],
+      [ "PZ_ERR_INTERNAL", "_pz_constants_8h.html#abedd46054ca64684c9af1a67f09dee43a67faef9a07beb21884e4a9818e141e79", null ],
+      [ "PZ_ERR_BUFFER_TOO_SMALL", "_pz_constants_8h.html#abedd46054ca64684c9af1a67f09dee43adf88cd666fae07baf71a9303d1c2ca69", null ],
+      [ "PZ_ERR_NOT_READY", "_pz_constants_8h.html#abedd46054ca64684c9af1a67f09dee43ab93f9011b58986f8f06a3d11d7b6da24", null ]
+    ] ],
     [ "RayDerivativeType", "_pz_constants_8h.html#a807ecb4005a2064ffa042b73d7a86133", [
       [ "RDT_UNSCALED", "_pz_constants_8h.html#a807ecb4005a2064ffa042b73d7a86133a11d7eb2a241d1f950a5d106da362c92b", null ],
       [ "RDT_SCALED", "_pz_constants_8h.html#a807ecb4005a2064ffa042b73d7a86133a40b7acd4ac6f46d87bf21d40d4ef873e", null ]
@@ -80,6 +89,11 @@ var _pz_constants_8h =
     [ "Space", "_pz_constants_8h.html#ab11a1dda34491acff014ddfc9e6bafb8", [
       [ "Camera", "_pz_constants_8h.html#ab11a1dda34491acff014ddfc9e6bafb8a72159b99f162eb7444ea0810dcce4442", null ],
       [ "World", "_pz_constants_8h.html#ab11a1dda34491acff014ddfc9e6bafb8a81f4537631c9ab219ec74de554483adc", null ]
+    ] ],
+    [ "StereoMode", "_pz_constants_8h.html#a20500aa6c8f5d67536fc6206d9e3ddf6", [
+      [ "All", "_pz_constants_8h.html#a20500aa6c8f5d67536fc6206d9e3ddf6a54991d225c58ce0af43461d4e9a82312", null ],
+      [ "Tagged_Only", "_pz_constants_8h.html#a20500aa6c8f5d67536fc6206d9e3ddf6a31124dda321201fc6b3e12dceff34365", null ],
+      [ "Non_Tagged_Only", "_pz_constants_8h.html#a20500aa6c8f5d67536fc6206d9e3ddf6a473909c54177498d69ccb2946d163e4e", null ]
     ] ],
     [ "TransparencyRenderingType", "_pz_constants_8h.html#a36a74ae11377f0edba8dcb5070390a4d", [
       [ "PRZ_REGULAR", "_pz_constants_8h.html#a36a74ae11377f0edba8dcb5070390a4da7dd4b95e541632ef996ef1aeaf346dcc", null ],

@@ -33,8 +33,7 @@ var searchData=
   ['ismaterialcacheablecallback_30',['IsMaterialCacheableCallback',['../namespace_presen_z_1_1_cryptomatte_1_1v5__0.html#a57891b661130efe22df26681aa549449',1,'PresenZ::Cryptomatte::v5_0']]],
   ['isnormalinvalid_31',['IsNormalInvalid',['../group___n_o_z__vector.html#ga33e08de51eb4d6aebb7ecfc43a283d0f',1,'vector.h']]],
   ['isnozm4identity_32',['isNozM4Identity',['../matrix_8h.html#a50a9b90056a2d7f5e334189e001eed6e',1,'matrix.h']]],
-  ['isstereoscopic_33',['isStereoScopic',['../struct_presen_z_1_1_shading_1_1v5__0_1_1_pz_bend_ray.html#a25d24f3fc254ac9d7f43b9be22fadd34',1,'PresenZ::Shading::v5_0::PzBendRay']]],
-  ['issue_34',['Thread safety issue',['../group__bucket_a_p_i.html#ThreadSafety',1,'']]],
-  ['isvalid_35',['isValid',['../struct_presen_z_1_1_camera_1_1v5__0_1_1_pz_camera_ray.html#a5bc2a781be2586924afce4e4a4ea6697',1,'PresenZ::Camera::v5_0::PzCameraRay']]],
-  ['isvolumetric_36',['isVolumetric',['../struct_presen_z_1_1_detect_sample_1_1v5__0_1_1_save_data_structure.html#a6ada42ea3d29a108ebf63a249a02d0fb',1,'PresenZ::DetectSample::v5_0::SaveDataStructure::isVolumetric'],['../struct_presen_z_1_1_detect_sample_1_1v5__0_1_1_pz_detect_sample.html#a6ada42ea3d29a108ebf63a249a02d0fb',1,'PresenZ::DetectSample::v5_0::PzDetectSample::isVolumetric']]]
+  ['issue_33',['Thread safety issue',['../group__bucket_a_p_i.html#ThreadSafety',1,'']]],
+  ['isvalid_34',['isValid',['../struct_presen_z_1_1_camera_1_1v5__0_1_1_pz_camera_ray.html#a5bc2a781be2586924afce4e4a4ea6697',1,'PresenZ::Camera::v5_0::PzCameraRay']]],
+  ['isvolumetric_35',['isVolumetric',['../struct_presen_z_1_1_detect_sample_1_1v5__0_1_1_save_data_structure.html#a6ada42ea3d29a108ebf63a249a02d0fb',1,'PresenZ::DetectSample::v5_0::SaveDataStructure::isVolumetric'],['../struct_presen_z_1_1_detect_sample_1_1v5__0_1_1_pz_detect_sample.html#a6ada42ea3d29a108ebf63a249a02d0fb',1,'PresenZ::DetectSample::v5_0::PzDetectSample::isVolumetric']]]
 ];

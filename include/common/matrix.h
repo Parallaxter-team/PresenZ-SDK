@@ -1,8 +1,9 @@
 #ifndef _matrix_h_
 #define _matrix_h_
+
 #include "vector.h"
 #include <array>
-
+#include <limits>
 
 typedef std::array< std::array<float, 3>, 3 > NozMatrix3;
 typedef std::array< std::array<float, 4>, 4 > NozMatrix;
@@ -346,6 +347,7 @@ inline void NozM4HandnessAxisMatrix(int handness, int upAxis, NozMatrix& mout)
         NozM4_MatrixByMatrixMult(mout, flip, mout);
     }
 }
+
 
 
 #endif

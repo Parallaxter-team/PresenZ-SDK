@@ -152,8 +152,9 @@ namespace PresenZ {
             /// @brief Set Deep reflection data. Eye will be which is currently looking at geometry. If both eyes are 
             /// used, IPD will define the inter pupillary distance, distance between the eyes (in units, mm by default).
             /// @param[in] eye The current rendering eye
+            /// @param[in] stereoMode What to render in the second eye.
             /// @param[in] IPD the distance between the two eyes in mm
-            presenz_plugin_sdk_EXPORT void PzSetDeepReflection(const Eye& eye, const double& IPD = 63.5);
+            presenz_plugin_sdk_EXPORT void PzSetDeepReflection(const Eye& eye, const StereoMode& stereoMode = StereoMode::All, const double& IPD = 63.5);
 
             /// @brief Set motion vector computation. You should enable this if you want to record geometry velocities for better animation frame interpolation. 
             /// If the ray tracer supports it, it should register velocities as a stream of "AOV" under the name
@@ -184,9 +185,9 @@ namespace PresenZ {
             /// @param[in] hasExternalCounter true if we are using a external counter.
             presenz_plugin_sdk_EXPORT void PzSetExternalCounter(const bool& hasExternalCounter = false);
 
-            /// @brief Declare if we are using wants to the legacy sample merger.
-            /// @param[in] useLegacy true if we are using the legacy code.
-            presenz_plugin_sdk_EXPORT void PzSetLegacySampleMerger(const bool& useLegacy = false);
+            /// @brief Declare if we the SDK should check the validity of render samples.
+            /// @param[in] enabled true if the SDK will do the check.
+            presenz_plugin_sdk_EXPORT void PzSetSampleChecker(const bool& enabled = false);
 
             /// @brief Set the width and height for each render bucket.
             /// @param[in] width The width of the bucket.
@@ -263,7 +264,7 @@ namespace PresenZ {
             /// pixels than the current render target resolution allows. If this is the case, PresenZ can render in multiple "blocks"
             /// You will invoke the render target multiple times and invoke PzSetCurrentBlockIndex(x) accordingly.
             struct PzResolutionParam {
-                inline PzResolutionParam() : valid(false), resolutionX(0), resolutionY(0), blockCount(0) {};
+                inline PzResolutionParam() : resolutionX(0), resolutionY(0), blockCount(0), valid(false) {};
                 size_t resolutionX; /**< resolutionX current render target resolution in X (width) */
                 size_t resolutionY; /**< current render target resolution in Y (height) */
                 size_t blockCount; /**< total numbers of blocks */

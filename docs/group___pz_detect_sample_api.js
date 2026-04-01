@@ -50,11 +50,17 @@ var group___pz_detect_sample_api =
       [ "transpType", "struct_presen_z_1_1_detect_sample_1_1v5__0_1_1_pz_detect_sample.html#ae89f8742850b3f5fb55f23ccf9a55d86", null ]
     ] ],
     [ "PreviousHitDataCallBack", "group___pz_detect_sample_api.html#gad1c11e248016b9fe84bee9d776e2af39", null ],
+    [ "PzDetectDataStructureStorage", "group___pz_detect_sample_api.html#ga08ade3eac9c7449f776ac56a58ae3b83", null ],
     [ "RayTestCallback", "group___pz_detect_sample_api.html#ga900fa23c41aea75a5070981316106f3b", null ],
     [ "SaveDataCallBack", "group___pz_detect_sample_api.html#ga1515cf5439658e4351c3a3d106ff8087", null ],
+    [ "PzAddSampleToStorage", "group___pz_detect_sample_api.html#gafd73ca8f2541b28feee640ece5ebce71", null ],
+    [ "PzCreateStorage", "group___pz_detect_sample_api.html#gaf87b932011e550f5c50b2e0be273534a", null ],
+    [ "PzDestroyStorage", "group___pz_detect_sample_api.html#ga9322473e4dff139959be2180c3f94148", null ],
+    [ "PzFlushStorage", "group___pz_detect_sample_api.html#gadcb143316ef38291862493ab340fc6b4", null ],
     [ "PzGetScanCam", "group___pz_detect_sample_api.html#gafe6d62e3d75c22f285d226b751669f4f", null ],
     [ "PzIsAtProximity", "group___pz_detect_sample_api.html#ga4c07cf8ac11a3ab67169989cb844ea74", null ],
     [ "PzMatchSampleIndex", "group___pz_detect_sample_api.html#gaac4c7d95f316fc322a4cc36dd5b09e58", null ],
     [ "PzProcessDetectSample", "group___pz_detect_sample_api.html#gab5962d36866286cc996491c57382d8ad", null ],
-    [ "PzProcessDetectSample", "group___pz_detect_sample_api.html#ga50a309149dfd3120e636960a329bba53", null ]
+    [ "PzProcessDetectSample", "group___pz_detect_sample_api.html#ga50a309149dfd3120e636960a329bba53", null ],
+    [ "PzReassignStorage", "group___pz_detect_sample_api.html#ga7a0998662550ba12c75b896803c6c9c9", null ]
 ];

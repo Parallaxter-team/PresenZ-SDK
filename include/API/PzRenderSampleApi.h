@@ -5,6 +5,7 @@
 #define _PzRenderSampleAPI_h_
 
 #include "PzExport.h"
+#include "PzConstants.h"
 #include "common/color.h"
 
 #include "PzPhaseApi.h"
@@ -12,6 +13,7 @@
 #include <vector>
 #include <array>
 #include <cstring>
+#include <cstdint>
 
 /// \file PzRenderSampleApi.h
 
@@ -196,16 +198,6 @@ namespace PRESENZ_VERSION_NS {
     typedef struct PzRenderSamplesStorage        PzRenderSamplesStorage;
     typedef struct PzRenderSampleBuilder         PzRenderSampleBuilder;
 
-    typedef enum PzResult {
-        PZ_OK = 0,
-        PZ_ERR_INVALID_ARGUMENT,
-        PZ_ERR_OUT_OF_MEMORY,
-        PZ_ERR_INTERNAL,
-        PZ_ERR_BUFFER_TOO_SMALL,
-        PZ_ERR_NOT_READY
-    } PzResult;
-
-
     enum NeighborIdx {
         NEIGHBOR_TOP_LEFT = 0,
         NEIGHBOR_TOP = 1,
@@ -305,17 +297,33 @@ namespace PRESENZ_VERSION_NS {
     /**
      * @brief Creates a render-sample storage container.
      *
-     * The storage owns an internal list/arena of samples. The integer
-     * parameters @p x and @p y capture per-storage metadata you’ll need later
-     * (e.g., pixel coordinates, tile indices, or dimensions).
+     * The storage owns an internal list/arena of samples per pixel.
+     * @count is for memory reservation. It's usually the maximum number of samples per pixel, 
+     * but you can have several depths, it can be higher. The storage with grow as needed, 
+     * but providing a good initial count can minimize reallocations and thread locking.
+     * This function is thread-safe and can be called concurrently by multiple threads to add samples.
      *
      * @param[out] outStorage  Receives the newly created storage handle. Must not be NULL.
-     * @param[in]  x           Caller-supplied integer metadata (e.g., pixel X).
-     * @param[in]  y           Caller-supplied integer metadata (e.g., pixel Y).
+     * @param[in]  px          pixel X coordinate.
+     * @param[in]  py          pixel Y coordinate.
+     * @param[in]  count       Expected number of samples.
      * @return PZ_OK on success, error otherwise.
      */
     presenz_plugin_sdk_EXPORT
-        PzResult PzCreateStorage(PzRenderSamplesStorage** outStorage, int32_t x, int32_t y);
+        PzResult PzCreateStorage(PzRenderSamplesStorage** outStorage, uint32_t px, uint32_t py, uint32_t count);
+
+    /**
+     * @brief Re-use a render-sample storage container.
+     * 
+     * It will re-use the storage without redoing any memory allocation.
+     *
+     * @param[out] storage     the storage handle. Must not be NULL.
+     * @param[in]  px          pixel X coordinate.
+     * @param[in]  py          pixel Y coordinate.
+     * @return PZ_OK on success, error otherwise.
+     */
+    presenz_plugin_sdk_EXPORT
+        PzResult PzReassignStorage(PzRenderSamplesStorage* storage, uint32_t px, uint32_t py);
 
     /**
      * @brief Destroys a storage and frees all owned samples.

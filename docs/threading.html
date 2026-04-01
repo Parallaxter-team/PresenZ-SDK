@@ -27,7 +27,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">PresenZ SDK<span id="projectnumber">&#160;5.0.0</span>
+   <div id="projectname">PresenZ SDK<span id="projectnumber">&#160;5.0.1</span>
    </div>
   </td>
  </tr>
@@ -191,7 +191,7 @@ Render Phase</h3>
 <div class="line">);</div>
 <div class="line"><a class="code hl_function" href="group___pz_detect_sample_api.html#ga50a309149dfd3120e636960a329bba53">PresenZ::DetectSample::PzProcessDetectSample</a>(&amp;probe, sample); <span class="comment">// no thread id needed</span></div>
 <div class="ttc" id="agroup___pz_detect_sample_api_html_ga50a309149dfd3120e636960a329bba53"><div class="ttname"><a href="group___pz_detect_sample_api.html#ga50a309149dfd3120e636960a329bba53">PresenZ::DetectSample::v5_0::PzProcessDetectSample</a></div><div class="ttdeci">NozRGBA PzProcessDetectSample(RayTestInterface *intfPtr, const PzDetectSample &amp;sample, const size_t &amp;threadIndex)</div><div class="ttdoc">During the detection phase, ray intersections need to be notified to PresenZ through PzProcessDetectS...</div></div>
-<div class="ttc" id="astruct_presen_z_1_1_detect_sample_1_1v5__0_1_1_ray_test_interface_html"><div class="ttname"><a href="struct_presen_z_1_1_detect_sample_1_1v5__0_1_1_ray_test_interface.html">PresenZ::DetectSample::v5_0::RayTestInterface</a></div><div class="ttdoc">This interface is forwarded to PzProcessDetectSample() so that PresenZ can perform an additional visi...</div><div class="ttdef"><b>Definition</b> PzDetectSampleApi.h:94</div></div>
+<div class="ttc" id="astruct_presen_z_1_1_detect_sample_1_1v5__0_1_1_ray_test_interface_html"><div class="ttname"><a href="struct_presen_z_1_1_detect_sample_1_1v5__0_1_1_ray_test_interface.html">PresenZ::DetectSample::v5_0::RayTestInterface</a></div><div class="ttdoc">This interface is forwarded to PzProcessDetectSample() so that PresenZ can perform an additional visi...</div><div class="ttdef"><b>Definition</b> PzDetectSampleApi.h:97</div></div>
 </div><!-- fragment --><p> PzProcessDetectSample() invokes your SaveDetect callback with a PresenZ::DetectSample::SaveDataStructure. You must persist this data—either in your own memory structures or via the renderer’s AOVs (as in our Arnold plugin).</p>
 <p>When you need to free memory or reach a natural boundary (tile/scanline/frame), flush the packets:</p>
 <div class="fragment"><div class="line">PzFlushSamplesToFile(savedData);</div>

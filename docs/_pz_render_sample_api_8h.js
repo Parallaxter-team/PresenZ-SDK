@@ -4,7 +4,6 @@ var _pz_render_sample_api_8h =
     [ "PzFilteredCallback", "_pz_render_sample_api_8h.html#ga7562d2b9befba62bd549e4da4b8e739f", null ],
     [ "PzRenderSampleBuilder", "_pz_render_sample_api_8h.html#ga5271135818e4e2aec90e994765e8b233", null ],
     [ "PzRenderSamplesStorage", "_pz_render_sample_api_8h.html#gadd93269fbaeda3e63e6215afcec79aca", null ],
-    [ "PzResult", "_pz_render_sample_api_8h.html#gab4f58156606b24e26f76a1da9b270957", null ],
     [ "NeighborIdx", "_pz_render_sample_api_8h.html#ga4ef55418601be1e8c1ddd35bdaf7096f", [
       [ "NEIGHBOR_TOP_LEFT", "_pz_render_sample_api_8h.html#gga4ef55418601be1e8c1ddd35bdaf7096fa86e5b917734ee693e0791f7d5876172d", null ],
       [ "NEIGHBOR_TOP", "_pz_render_sample_api_8h.html#gga4ef55418601be1e8c1ddd35bdaf7096faee84cd734fd7a6b888a32d684c18e296", null ],
@@ -15,14 +14,6 @@ var _pz_render_sample_api_8h =
       [ "NEIGHBOR_BOTTOM_LEFT", "_pz_render_sample_api_8h.html#gga4ef55418601be1e8c1ddd35bdaf7096fafb3ce127992a625a2081d31965aefe5a", null ],
       [ "NEIGHBOR_BOTTOM", "_pz_render_sample_api_8h.html#gga4ef55418601be1e8c1ddd35bdaf7096fa68ebd90b35e2cd8850edacb3bf2bd712", null ],
       [ "NEIGHBOR_BOTTOM_RIGHT", "_pz_render_sample_api_8h.html#gga4ef55418601be1e8c1ddd35bdaf7096fa47cd4cceb54f16651780700a579b99ec", null ]
-    ] ],
-    [ "PzResult", "_pz_render_sample_api_8h.html#gabedd46054ca64684c9af1a67f09dee43", [
-      [ "PZ_OK", "_pz_render_sample_api_8h.html#ggabedd46054ca64684c9af1a67f09dee43aa2e0061c6770295ad23b568d4cec1d83", null ],
-      [ "PZ_ERR_INVALID_ARGUMENT", "_pz_render_sample_api_8h.html#ggabedd46054ca64684c9af1a67f09dee43a745aa80e1c7e995f2be912f368cf8864", null ],
-      [ "PZ_ERR_OUT_OF_MEMORY", "_pz_render_sample_api_8h.html#ggabedd46054ca64684c9af1a67f09dee43a27fca8f5be4f02a8eb0aa05159864423", null ],
-      [ "PZ_ERR_INTERNAL", "_pz_render_sample_api_8h.html#ggabedd46054ca64684c9af1a67f09dee43a67faef9a07beb21884e4a9818e141e79", null ],
-      [ "PZ_ERR_BUFFER_TOO_SMALL", "_pz_render_sample_api_8h.html#ggabedd46054ca64684c9af1a67f09dee43adf88cd666fae07baf71a9303d1c2ca69", null ],
-      [ "PZ_ERR_NOT_READY", "_pz_render_sample_api_8h.html#ggabedd46054ca64684c9af1a67f09dee43ab93f9011b58986f8f06a3d11d7b6da24", null ]
     ] ],
     [ "operator*", "_pz_render_sample_api_8h.html#ga17dc8f3f96886addb025581f01b67b84", null ],
     [ "operator*", "_pz_render_sample_api_8h.html#gaead499b6215edfb92a75bf8db3ac6415", null ],
@@ -51,7 +42,7 @@ var _pz_render_sample_api_8h =
     [ "PzAddVelocitySampleAov", "_pz_render_sample_api_8h.html#gac810b8fe02c9e676fb16ef3db8aec78d", null ],
     [ "PzAssignAOVs", "_pz_render_sample_api_8h.html#ga5e9f01919371197e6ada8923f5fd8071", null ],
     [ "PzCreateSampleBuilder", "_pz_render_sample_api_8h.html#ga0752580b96616a9a88c4a3d82b41d79d", null ],
-    [ "PzCreateStorage", "_pz_render_sample_api_8h.html#ga3ba5716331fa2ca9f12032515d971302", null ],
+    [ "PzCreateStorage", "_pz_render_sample_api_8h.html#gad4103c809ea6fa614cb053058184f182", null ],
     [ "PzDestroySampleBuilder", "_pz_render_sample_api_8h.html#ga7fbc1215aa44c2bf9449ca005f0f6e3d", null ],
     [ "PzDestroyStorage", "_pz_render_sample_api_8h.html#ga096a8ec2ced4d6db32a0226d6ef80162", null ],
     [ "PzFilterRenderSample", "_pz_render_sample_api_8h.html#gaa6b91bc44a1e19d610922529c7810bff", null ],
@@ -68,6 +59,7 @@ var _pz_render_sample_api_8h =
     [ "PzGetAOVCount", "_pz_render_sample_api_8h.html#ga076c69777689d93e5396da48e6e3a453", null ],
     [ "PzGetRenderRayDepth", "_pz_render_sample_api_8h.html#gac5b64d5aa0e5687961a4574b3dd2c80a", null ],
     [ "PzProcessRenderSample", "_pz_render_sample_api_8h.html#gac509ae3f50cb6c1edc77f00a1e4e1ea1", null ],
+    [ "PzReassignStorage", "_pz_render_sample_api_8h.html#ga313ba806929fbf6d535a1676dc07bab7", null ],
     [ "PzReserveSamples", "_pz_render_sample_api_8h.html#gac5a9bccccd94563bc6faf89746110785", null ],
     [ "PzResetSampleBuilder", "_pz_render_sample_api_8h.html#ga7783a54e663c3c2974d92a4db7e21770", null ],
     [ "PzResizeAOVs", "_pz_render_sample_api_8h.html#ga433f0be5f977700d177a2d24f9896aae", null ],

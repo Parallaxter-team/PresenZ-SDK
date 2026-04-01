@@ -36,10 +36,11 @@ var searchData=
   ['specific_20location_33',['2.2.3 Ability to extract velocity at specific location',['../requirements.html#autotoc_md13',1,'']]],
   ['standard_20attributes_34',['9.1 Standard attributes',['../samples.html#autotoc_md56',1,'']]],
   ['start_20a_20few_20renders_20in_20a_20row_35',['2.1.2 Ability to start a few renders in a row',['../requirements.html#autotoc_md5',1,'']]],
-  ['stereoscopic_20images_36',['Stereoscopic images',['../stereo.html',1,'']]],
-  ['sub_20sampling_20mechanism_37',['2.1.1 Control the sub-sampling mechanism',['../requirements.html#autotoc_md4',1,'']]],
-  ['support_38',['Support',['../cryptomatte.html',1,'Cryptomatte Support'],['../support.html',1,'Support']]],
-  ['system_39',['System',['../init_termination.html#autotoc_md14',1,'3.1 Setting up PresenZ error reporting system'],['../threading.html#autotoc_md34',1,'5.1 Internal Bucket system']]],
-  ['system_20in_20your_20renderer_40',['If there is no bucket system in your renderer',['../group__bucket_a_p_i.html#NoBucketSystem',1,'']]],
-  ['system_20initialization_41',['System Initialization',['../threading.html#autotoc_md35',1,'5.1.1 System Initialization'],['../threading.html#autotoc_md44',1,'5.2.1 System Initialization']]]
+  ['stereomode_36',['StereoMode',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a20500aa6c8f5d67536fc6206d9e3ddf6',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['stereoscopic_20images_37',['Stereoscopic images',['../stereo.html',1,'']]],
+  ['sub_20sampling_20mechanism_38',['2.1.1 Control the sub-sampling mechanism',['../requirements.html#autotoc_md4',1,'']]],
+  ['support_39',['Support',['../cryptomatte.html',1,'Cryptomatte Support'],['../support.html',1,'Support']]],
+  ['system_40',['System',['../init_termination.html#autotoc_md14',1,'3.1 Setting up PresenZ error reporting system'],['../threading.html#autotoc_md34',1,'5.1 Internal Bucket system']]],
+  ['system_20in_20your_20renderer_41',['If there is no bucket system in your renderer',['../group__bucket_a_p_i.html#NoBucketSystem',1,'']]],
+  ['system_20initialization_42',['System Initialization',['../threading.html#autotoc_md35',1,'5.1.1 System Initialization'],['../threading.html#autotoc_md44',1,'5.2.1 System Initialization']]]
 ];

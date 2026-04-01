@@ -66,7 +66,6 @@ var group___render_sample =
     [ "PzFilteredCallback", "group___render_sample.html#ga7562d2b9befba62bd549e4da4b8e739f", null ],
     [ "PzRenderSampleBuilder", "group___render_sample.html#ga5271135818e4e2aec90e994765e8b233", null ],
     [ "PzRenderSamplesStorage", "group___render_sample.html#gadd93269fbaeda3e63e6215afcec79aca", null ],
-    [ "PzResult", "group___render_sample.html#gab4f58156606b24e26f76a1da9b270957", null ],
     [ "NeighborIdx", "group___render_sample.html#ga4ef55418601be1e8c1ddd35bdaf7096f", [
       [ "NEIGHBOR_TOP_LEFT", "group___render_sample.html#gga4ef55418601be1e8c1ddd35bdaf7096fa86e5b917734ee693e0791f7d5876172d", null ],
       [ "NEIGHBOR_TOP", "group___render_sample.html#gga4ef55418601be1e8c1ddd35bdaf7096faee84cd734fd7a6b888a32d684c18e296", null ],
@@ -77,14 +76,6 @@ var group___render_sample =
       [ "NEIGHBOR_BOTTOM_LEFT", "group___render_sample.html#gga4ef55418601be1e8c1ddd35bdaf7096fafb3ce127992a625a2081d31965aefe5a", null ],
       [ "NEIGHBOR_BOTTOM", "group___render_sample.html#gga4ef55418601be1e8c1ddd35bdaf7096fa68ebd90b35e2cd8850edacb3bf2bd712", null ],
       [ "NEIGHBOR_BOTTOM_RIGHT", "group___render_sample.html#gga4ef55418601be1e8c1ddd35bdaf7096fa47cd4cceb54f16651780700a579b99ec", null ]
-    ] ],
-    [ "PzResult", "group___render_sample.html#gabedd46054ca64684c9af1a67f09dee43", [
-      [ "PZ_OK", "group___render_sample.html#ggabedd46054ca64684c9af1a67f09dee43aa2e0061c6770295ad23b568d4cec1d83", null ],
-      [ "PZ_ERR_INVALID_ARGUMENT", "group___render_sample.html#ggabedd46054ca64684c9af1a67f09dee43a745aa80e1c7e995f2be912f368cf8864", null ],
-      [ "PZ_ERR_OUT_OF_MEMORY", "group___render_sample.html#ggabedd46054ca64684c9af1a67f09dee43a27fca8f5be4f02a8eb0aa05159864423", null ],
-      [ "PZ_ERR_INTERNAL", "group___render_sample.html#ggabedd46054ca64684c9af1a67f09dee43a67faef9a07beb21884e4a9818e141e79", null ],
-      [ "PZ_ERR_BUFFER_TOO_SMALL", "group___render_sample.html#ggabedd46054ca64684c9af1a67f09dee43adf88cd666fae07baf71a9303d1c2ca69", null ],
-      [ "PZ_ERR_NOT_READY", "group___render_sample.html#ggabedd46054ca64684c9af1a67f09dee43ab93f9011b58986f8f06a3d11d7b6da24", null ]
     ] ],
     [ "operator*", "group___render_sample.html#ga17dc8f3f96886addb025581f01b67b84", null ],
     [ "operator*", "group___render_sample.html#gaead499b6215edfb92a75bf8db3ac6415", null ],
@@ -113,7 +104,7 @@ var group___render_sample =
     [ "PzAddVelocitySampleAov", "group___render_sample.html#gac810b8fe02c9e676fb16ef3db8aec78d", null ],
     [ "PzAssignAOVs", "group___render_sample.html#ga5e9f01919371197e6ada8923f5fd8071", null ],
     [ "PzCreateSampleBuilder", "group___render_sample.html#ga0752580b96616a9a88c4a3d82b41d79d", null ],
-    [ "PzCreateStorage", "group___render_sample.html#ga3ba5716331fa2ca9f12032515d971302", null ],
+    [ "PzCreateStorage", "group___render_sample.html#gad4103c809ea6fa614cb053058184f182", null ],
     [ "PzDestroySampleBuilder", "group___render_sample.html#ga7fbc1215aa44c2bf9449ca005f0f6e3d", null ],
     [ "PzDestroyStorage", "group___render_sample.html#ga096a8ec2ced4d6db32a0226d6ef80162", null ],
     [ "PzFilterRenderSample", "group___render_sample.html#gaa6b91bc44a1e19d610922529c7810bff", null ],
@@ -130,6 +121,7 @@ var group___render_sample =
     [ "PzGetAOVCount", "group___render_sample.html#ga076c69777689d93e5396da48e6e3a453", null ],
     [ "PzGetRenderRayDepth", "group___render_sample.html#gac5b64d5aa0e5687961a4574b3dd2c80a", null ],
     [ "PzProcessRenderSample", "group___render_sample.html#gac509ae3f50cb6c1edc77f00a1e4e1ea1", null ],
+    [ "PzReassignStorage", "group___render_sample.html#ga313ba806929fbf6d535a1676dc07bab7", null ],
     [ "PzReserveSamples", "group___render_sample.html#gac5a9bccccd94563bc6faf89746110785", null ],
     [ "PzResetSampleBuilder", "group___render_sample.html#ga7783a54e663c3c2974d92a4db7e21770", null ],
     [ "PzResizeAOVs", "group___render_sample.html#ga433f0be5f977700d177a2d24f9896aae", null ],
