@@ -46,6 +46,25 @@ namespace PresenZ {
                 PT_callback = 2
             };
         }
+        using namespace PRESENZ_VERSION_NS;
+    }
+
+    namespace Camera {
+        namespace PRESENZ_VERSION_NS {
+            /// @brief Cubemap projection mode used by the stateless camera direction helpers (PzComputeCamDirectionFromPixelXY,
+            /// PzComputeClosestCamDirXY, ...). Mirrors the internal PresenZ::Camera::ProjectionMode values.
+            enum PzProjectionMode
+            {
+                /// Eco-spherical (equirectangular-like) projection.
+                PZ_PROJ_EcoSpherical = 0,
+                /// Standard cubemap projection.
+                PZ_PROJ_Cubemap = 1,
+                /// Cubemap variant where each face's UV is warped so texel density stays uniform across its
+                /// field of view, instead of the denser-at-the-center sampling of the plain cubemap mode.
+                PZ_PROJ_HomogeneousCubemap = 2
+            };
+        }
+        using namespace PRESENZ_VERSION_NS;
     }
 
     namespace Phase {
@@ -62,6 +81,7 @@ namespace PresenZ {
 
             };
         }
+        using namespace PRESENZ_VERSION_NS;
     }
 
     namespace DetectSample {
@@ -74,6 +94,7 @@ namespace PresenZ {
                 DST_stencilOpaque = 3
             };
         }
+        using namespace PRESENZ_VERSION_NS;
     }
 
     namespace Phase {
@@ -90,6 +111,18 @@ namespace PresenZ {
                 /// Both, if the renderer support it.		
                 PRZ_BOTH
             };
+            /// @brief Cubemap projection variant used during the Detection phase. The Render phase 
+            /// always reuses the projection stored in that przDetect file's header, 
+            /// so this parameter has no effect outside of PzInitPhase(Detect, ...).
+            enum CubemapProjectionMode
+            {
+                /// Standard cubemap projection.
+                PRZ_Cubemap = 0,
+                /// Cubemap variant where each face's UV is warped so texel density stays uniform across its
+                /// field of view, instead of the denser-at-the-center sampling of the plain cubemap mode. (default)
+                PRZ_HomogeneousCubemap = 1
+            };
+
             ///@brief Eye describes for which eye we are rendering, this is used in PresenZ to bend rays correctly.
             enum Eye
             {
@@ -211,15 +244,25 @@ namespace PresenZ {
                 VEC = 5,
                 /// 2D Vector
                 VEC2 = 6,
-                /// PresenZ Internal used only on our Buckets 
+                /// PresenZ Internal used only on our Buckets
                 // PRZ = 7,
-                // for cryptomatte
-                CRYPTOMATTE = 8,
-                // for cryptomatte, internal data
-                CRYPTOMATTE_INTERNAL = 9
+                // Cryptomatte: raw per-sample object/material/asset hash computed
+                // at render time (see pzcryptomatte.cpp). Never written to a
+                // przRender file directly - only the ranked/packed form below is.
+                CRYPTOMATTE_HASH = 8,
+                // Cryptomatte: the actual per-rank storage AOV (2x [float mask +
+                // half alpha] channels, eg. "cryptoObject00") - this is what
+                // really ends up as EXR channels on disk. The persisted
+                // "aovTypes" attribute for these still reads back as
+                // CRYPTOMATTE_HASH (8) though - przWriter() always stamps
+                // that value for the on-disk metadata, and code that reads a
+                // file back (eg. ZovPathCrypto) upgrades it to
+                // CRYPTOMATTE_RANK afterward so a re-write doesn't drop it.
+                CRYPTOMATTE_RANK = 9
             };
 
         }
+        using namespace PRESENZ_VERSION_NS;
     }
 }
 #endif // __PZ_CONSTANTS_H__

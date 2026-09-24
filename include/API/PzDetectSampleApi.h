@@ -33,6 +33,33 @@ namespace PRESENZ_VERSION_NS {
     /// @param[in] permissiveNess A factor to scale the sensitivity at which two points are considered close enough.
     /// @return True if two points are close enough to be indistinguishable, False if the points are noticeably far from eachother.
     presenz_plugin_sdk_EXPORT bool PzIsAtProximity(float zMin, float zMax, const float permissiveNess = 1.0f);
+
+    ///\brief Check if two points are close enough to be indistinguishable
+    /// @param[in] zMin The depth of the first hitpoint.
+    /// @param[in] zMax The depth of the second hitpoint.
+    /// @param[in] resolutionX The horizontal resolution (in pixels) proximity is evaluated against.
+    /// @param[in] permissiveNess A factor to scale the sensitivity at which two points are considered close enough.
+    /// @return True if two points are close enough to be indistinguishable, False if the points are noticeably far from eachother.
+    presenz_plugin_sdk_EXPORT bool PzCheckProximity(float zMin, float zMax, float resolutionX, const float permissiveNess = 1.0f);
+
+    /// \defgroup PzStatelessDepthApi Stateless depth/angle quantization helpers
+    /// \brief PresenZ encodes depth (in cm) as a 15-bit quantized angle (atan-space), so that depth precision
+    /// scales with angular resolution instead of linear distance. These helpers expose that codec directly,
+    /// without needing a PresenZ Phase context.
+    /// \{
+
+    /// @brief Decode a 15-bit atan-quantized value back into a depth, in cm.
+    /// @param[in] angle16 The quantized value, in the [0, 2^15 - 1] range.
+    /// @return The decoded depth, in cm.
+    presenz_plugin_sdk_EXPORT float PzAngle16ToDepth(int angle16);
+
+    /// @brief Encode a depth (in cm) into a 15-bit atan-quantized value, refined to pick the closest of the two
+    /// candidate quantization steps that straddle the input depth.
+    /// @param[in] z The depth to encode, in cm.
+    /// @return The quantized value, in the [0, 2^15 - 1] range.
+    presenz_plugin_sdk_EXPORT int PzDepthToAngle16(float z);
+
+    /// \}
 }
 using namespace PRESENZ_VERSION_NS;
 }
@@ -198,7 +225,7 @@ namespace PRESENZ_VERSION_NS {
     /**
     * @brief Adds the current builder state as a sample into a storage.
     *
-    * The builder’s contents are copied into @p storage’s internal list.
+    * The builderï¿½s contents are copied into @p storageï¿½s internal list.
     * The builder remains valid; reuse it after @ref PzResetSampleBuilder.
     *
     * @param[in,out] storage  Target storage. Must not be NULL.

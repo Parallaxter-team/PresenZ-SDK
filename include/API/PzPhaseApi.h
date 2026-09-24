@@ -7,6 +7,8 @@
 #ifndef _PZPHASE_h_
 #define _PZPHASE_h_
 
+#include <cstdint>
+
 #include "PzExport.h"
 #include "PzConstants.h"
 #include "common/matrix.h"
@@ -42,10 +44,26 @@ namespace PresenZ {
             /// \{
             presenz_plugin_sdk_EXPORT bool PzIsMyPlaque(const int& x, const int& y, const size_t& pcam, const size_t& pX, const size_t& pY);
 
+            /// @brief Set the camera indices that you want to render. If not set, PresenZ will render all the cameras.
+            /// @param[in] indexes An array of camera indices to render. These indices correspond to the order of the cameras in the file header, starting at 0.
+            /// @param[in] count The number of camera indices provided in the array.
+            presenz_plugin_sdk_EXPORT void PzSetCameraIndices(const int* indexes, int count);
+
+            /// @brief Set the camera indices that you want to render. If not set, PresenZ will render all the cameras.
+            /// @param[in] jsonArray A JSON array of camera indices to render. These indices correspond to the order of the cameras in the file header, starting at 0.
+            presenz_plugin_sdk_EXPORT void PzSetCameraIndices(const char* jsonArray);
+
             /// @brief This is the very first call to PresenZ. This will tell PresenZ what you are about to render.
             /// @param[in] phase The current phase to render.
             /// @param[in] renderEngineId The id of the current render engine in use.
-            presenz_plugin_sdk_EXPORT void PzInitPhase(const Phase& phase, const PresenZ::Util::RenderingEngineId& renderEngineId);
+            presenz_plugin_sdk_EXPORT void PzInitPhase(const Phase& phase);
+
+            /// @brief Set the version of the extension. It is not mandatory to call this function, but it is recommended to do so. If not called, the version will be set to 0.0.0 by default.
+            /// @param[in] extension The name of the extension.
+            /// @param[in] major The major version of the extension.
+            /// @param[in] minor The minor version of the extension.
+            /// @param[in] patch The patch version of the extension.
+            presenz_plugin_sdk_EXPORT void PzSetExtension(const char* extension, int major, int minor, int patch);
 
             /// @brief Set the current camera transform. This is a camera matrix. You do not have to call both, calling only one of them is sufficient.
             /// @param[in] camToWorld A 4x4 matrix  defining the camera to world transformation.
@@ -148,6 +166,13 @@ namespace PresenZ {
             /// @brief Set the pixel filter width
             /// @param[in] filterWidth The width of the pixel filter to use for the rendering.
             presenz_plugin_sdk_EXPORT void PzSetPixelFilterWidth(const float& filterWidth);
+
+            /// @brief Set the cubemap projection variant used by the Detection phase. Defaults to PRZ_HomogeneousCubemap.
+            /// This setting only has an effect during the Detection phase: the Render phase 
+            /// always reuses the projection stored in that file's header,
+            /// so it does not need to be set again for those phases.
+            /// @param[in] projectionMode The cubemap projection variant to use for the Detection phase.
+            presenz_plugin_sdk_EXPORT void PzSetCubemapProjectionMode(const CubemapProjectionMode& projectionMode);
 
             /// @brief Set Deep reflection data. Eye will be which is currently looking at geometry. If both eyes are 
             /// used, IPD will define the inter pupillary distance, distance between the eyes (in units, mm by default).

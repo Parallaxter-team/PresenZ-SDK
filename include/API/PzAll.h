@@ -11,7 +11,8 @@
 #include "PzBlockApi.h"
 #include "PzBucketApi.h"
 #include "PzCameraApi.h"
-#include "PzCryptomatteAPi.h"
+#include "PzGeometryApi.h"
+#include "PzCryptomatteApi.h"
 #include "PzLicensingApi.h"
 #include "PzShadingApi.h"
 

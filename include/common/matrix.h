@@ -51,8 +51,8 @@ inline bool isNozM4Identity(const NozMatrix& m, float eps = 1e-6f) {
     NozMatrix identityMat;
     NozM4Idendity(identityMat);
 
-    for (int i = 0; i < 3; ++i) {
-        for (int k = 0; k < 3; ++k)
+    for (int i = 0; i < 4; ++i) {
+        for (int k = 0; k < 4; ++k)
             if (fabsf(identityMat[i][k] - m[i][k]) > eps)
                 return false;
     }

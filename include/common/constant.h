@@ -8,6 +8,7 @@
 #define NOZ_PI                 (3.1415926535897931f)   
 #define NOZ_PITIMES2           (6.2831853071795862f)  /**< 2 * pi                 */
 #define NOZ_PIOVER2            (1.5707963267948966f)
+#define NOZ_PIOVER4            (0.785398163397448275f)
 #define NOZ_E                  (2.7182818284590452f) 
 #define NOZ_DTOR               (0.0174532925199433f)   /**< Degrees to radians      */
 #define NOZ_RTOD               (57.295779513082323f)   /**< Radians to degrees      */

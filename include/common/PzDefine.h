@@ -2,7 +2,7 @@
 #define _PresenZ_Utility_define_h_
 
 #ifndef PRESENZ_VERSION_NS 
-#define PRESENZ_VERSION_NS v5_0
+#define PRESENZ_VERSION_NS v6_0
 #endif
 
 #include <sstream>
@@ -13,30 +13,6 @@
 namespace PresenZ {
 namespace Util {
 namespace PRESENZ_VERSION_NS {
-
-	///@brief Rendered ID. Please contact us to add officially yours in the list.
-    enum class RenderingEngineId {
-		/// Undefined renderer
-        UNDEFINED = 0,
-		/// VRAY
-        VRAY = 1,
-		/// PRMAN
-        RENDERMAN = 2,
-		/// Corona
-        CORONA = 3,
-		/// Houdini output
-        HOUDINI = 4,
-		/// Arnold
-        ARNOLD = 5,
-        // Vray Japan
-		VRAY_JAPAN = 6,
-		// Nuke
-		NUKE = 7,
-		/// For developping
-        PRESENZ_DEVELOP = 49,
-		/// For debugging
-        PRESENZ_DEBUG = 50
-    };
 
 /// @brief Exception handler
 class Exception : public std::string, public std::exception

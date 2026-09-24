@@ -8,9 +8,10 @@
 #define _PzbucketAPI_h_
 
 #include "PzExport.h"
-#include <vector>
-#include "PzRenderSampleApi.h"
-#include "PzDetectSampleApi.h"
+
+// Forward declarations
+namespace PresenZ { namespace RenderSample { namespace PRESENZ_VERSION_NS { struct PzFilteredSample; } using namespace PRESENZ_VERSION_NS; } }
+namespace PresenZ { namespace DetectSample { namespace PRESENZ_VERSION_NS { struct SaveDataStructure; } using namespace PRESENZ_VERSION_NS; } }
 
 namespace PresenZ {
 namespace BinIO {

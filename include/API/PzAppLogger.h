@@ -8,7 +8,6 @@
 #include "PzExport.h"
 
 #include "PzConstants.h"
-// needed for defining C-String variadic function
 #include <stdarg.h>
 #include <stddef.h>
 

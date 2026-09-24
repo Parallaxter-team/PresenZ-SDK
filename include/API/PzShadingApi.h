@@ -8,11 +8,8 @@
 #define _PZSHADINGAPI_h_
 
 #include "PzExport.h"
-#include "PzDetectSampleApi.h"
 #include "PzConstants.h"
 #include "common/vector.h"
-#include "PzPhaseApi.h"
-#include "PzCameraApi.h"
 
 namespace PresenZ {
 namespace Shading {

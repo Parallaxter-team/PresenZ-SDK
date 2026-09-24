@@ -1,7 +1,11 @@
 #ifndef _PZCRYPTOMATTEAPI_h_
 #define _PZCRYPTOMATTEAPI_h_
 
-#include "PzRenderSampleApi.h"
+#include "PzExport.h"
+#include <cstddef> // size_t
+
+// Forward declaration
+namespace PresenZ { namespace RenderSample { namespace PRESENZ_VERSION_NS { struct PzRenderSampleBuilder; } using namespace PRESENZ_VERSION_NS; } }
 
 
 namespace PresenZ {

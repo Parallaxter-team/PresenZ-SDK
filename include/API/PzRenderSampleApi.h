@@ -7,11 +7,7 @@
 #include "PzExport.h"
 #include "PzConstants.h"
 #include "common/color.h"
-
-#include "PzPhaseApi.h"
-
-#include <vector>
-#include <array>
+#include "common/vector.h"
 #include <cstring>
 #include <cstdint>
 
@@ -465,8 +461,9 @@ namespace PRESENZ_VERSION_NS {
 
     /// @brief Will tag the current sample with a different color if it has been seen by the right eye. 
     /// @param[in] sb Sample that will be updated
-    /// @param[in] rightColor 4D vector containing the RGB color for the right eye
-    presenz_plugin_sdk_EXPORT PzResult PzAddRightColorSampleAov(PzRenderSampleBuilder* sb, const NozRGB &rightColor);
+    /// @param[in] rightColor 4D vector containing the RGBA color for the right eye
+    presenz_plugin_sdk_EXPORT PzResult PzAddRightColorSampleAov(PzRenderSampleBuilder* sb, const NozRGBA& rightColor);
+
 
     /// @brief Add your own custom type of data.
     /// @param[in] sb Sample that will be updated
