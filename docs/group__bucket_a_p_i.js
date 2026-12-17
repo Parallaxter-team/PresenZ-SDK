@@ -1,14 +1,15 @@
 var group__bucket_a_p_i =
 [
-    [ "PzBucketFlushToMemory", "group__bucket_a_p_i.html#gaa1da604697c4cb863e4d4d46d874b8fb", null ],
-    [ "PzBucketFlushToMemory", "group__bucket_a_p_i.html#ga8c4bf8e7ee980a013396f738d1b23503", null ],
-    [ "PzFlushMemoryBufferToFile", "group__bucket_a_p_i.html#ga83b191cabc501e07a09a470e4fa5c9dd", null ],
-    [ "PzFlushSamplesToFile", "group__bucket_a_p_i.html#ga9f4595d2d5a4e2208d0ee9dab85ccb8d", null ],
-    [ "PzFlushSamplesToFile", "group__bucket_a_p_i.html#ga06ba74426a570eebabe69583ec654ef9", null ],
-    [ "PzInitBucket", "group__bucket_a_p_i.html#gafe1645a695f8bebb0cc0ec8d319ead5a", null ],
-    [ "PzProcessAllBucketsToFile", "group__bucket_a_p_i.html#gaa4ed3ca9925f6556bd64c9454ef9050d", null ],
-    [ "PzProcessBucketFlushToFile", "group__bucket_a_p_i.html#ga641449af3dffba87b300ec4c85662277", null ],
-    [ "PzProcessBucketFlushToFile", "group__bucket_a_p_i.html#gac131bd2c254eac1badac0375eb5f082e", null ],
-    [ "PzProcessBucketGetBufferSize", "group__bucket_a_p_i.html#gab18c57ae8beac82eb5a77bd20806e0ca", null ],
-    [ "PzProcessBucketGetBufferSize", "group__bucket_a_p_i.html#ga9f7434b72156e7b978c4cf1000e5bbc9", null ]
+    [ "PzBucketFlushToMemory", "group__bucket_a_p_i.html#ga0e01b95d82b46aeac47ca371d1ae60c9", null ],
+    [ "PzBucketFlushToMemory", "group__bucket_a_p_i.html#gad4f377bc24ae9f9653338fb2bcc016b9", null ],
+    [ "PzFlushMemoryBufferToFile", "group__bucket_a_p_i.html#ga89f64f4eaa61653bddc707dcea20ffff", null ],
+    [ "PzFlushSamplesToFile", "group__bucket_a_p_i.html#ga707c43fe285a8b56f8415984eb14e27a", null ],
+    [ "PzFlushSamplesToFile", "group__bucket_a_p_i.html#gae476ad6b7192f729aa9c2877c9de1d01", null ],
+    [ "PzInitBucket", "group__bucket_a_p_i.html#ga56ca6daaabe55a5f61b7c630d5c39bb2", null ],
+    [ "PzProcessAllBucketsToFile", "group__bucket_a_p_i.html#gacc6ba5174d16504ad7390842c5bd077e", null ],
+    [ "PzProcessBucketFlushToFile", "group__bucket_a_p_i.html#gaa9248ceb7cb8252df7a5e3c178dfb1e6", null ],
+    [ "PzProcessBucketFlushToFile", "group__bucket_a_p_i.html#ga2270196b01780471e57e95080b609151", null ],
+    [ "PzProcessBucketGetBufferSize", "group__bucket_a_p_i.html#ga763196ae6f1e9056cdebb082a504f331", null ],
+    [ "PzProcessBucketGetBufferSize", "group__bucket_a_p_i.html#ga94a382fd75550ebb3c11a84493c7c40a", null ],
+    [ "PzReportBucketDone", "group__bucket_a_p_i.html#gad711b27fcd6bb18caf2b7f8f39d38cba", null ]
 ];

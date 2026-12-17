@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['l_0',['l',['../group___n_o_z___r_g_b_a.html#ga44d45276fbef0576bc73bcce99717251',1,'NozLAB']]]
+  ['l',['l',['../struct_noz_l_a_b.html#a44d45276fbef0576bc73bcce99717251',1,'NozLAB']]]
 ];

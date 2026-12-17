@@ -1,10 +1,24 @@
 var searchData=
 [
-  ['6_201_20initialization_0',['6.1 Initialization',['../transparencies.html#autotoc_md47',1,'']]],
-  ['6_202_20easy_20detection_20of_20transparent_20geometry_20with_20tags_1',['6.2 Easy detection of transparent geometry with tags',['../transparencies.html#autotoc_md48',1,'']]],
-  ['6_203_20referencing_20transparent_20geometry_2',['6.3 Referencing transparent geometry',['../transparencies.html#autotoc_md49',1,'']]],
-  ['6_20construction_20pattern_3',['9.6 Construction pattern',['../samples.html#autotoc_md65',1,'']]],
-  ['6_20driver_4',['11.6 Driver',['../arnold.html#autotoc_md76',1,'']]],
-  ['6_20shade_20a_20target_20viewed_20location_20from_20a_20custom_20viewpoint_5',['2.1.6 Shade a target viewed location from a custom viewpoint',['../requirements.html#autotoc_md9',1,'']]],
-  ['67_20operator_6',['11.67 Operator',['../arnold.html#autotoc_md77',1,'']]]
+  ['d',['d',['../struct_presen_z_1_1_detect_sample_1_1v7__0_1_1_ray_test_result.html#a873684cefeb665f3d5e6b495de57fc0d',1,'PresenZ::DetectSample::v7_0::RayTestResult::d()'],['../union_presen_z_1_1_render_sample_1_1v7__0_1_1_a_o_v_data.html#a6f364afbe132c4ecfea48bde1b0618ba',1,'PresenZ::RenderSample::v7_0::AOVData::d()'],['../union_presen_z_1_1_render_sample_1_1v7__0_1_1_a_o_v_data_filtered.html#a6f364afbe132c4ecfea48bde1b0618ba',1,'PresenZ::RenderSample::v7_0::AOVDataFiltered::d()']]],
+  ['data',['data',['../struct_presen_z_1_1_render_sample_1_1v7__0_1_1_pz_filtered_sample.html#a23f1be9f135dbddaac7710d7761d9845',1,'PresenZ::RenderSample::v7_0::PzFilteredSample::data()'],['../struct_presen_z_1_1_render_sample_1_1v7__0_1_1_pz_filtered_span.html#a9e84f62bb0c964b8e33c0dd9845241ef',1,'PresenZ::RenderSample::v7_0::PzFilteredSpan::data()']]],
+  ['dddx',['dDdx',['../struct_presen_z_1_1_camera_1_1v7__0_1_1_pz_camera_ray.html#a736153c8076e6040f9703e238e5b987c',1,'PresenZ::Camera::v7_0::PzCameraRay::dDdx()'],['../struct_presen_z_1_1_shading_1_1v7__0_1_1_pz_bend_ray.html#a736153c8076e6040f9703e238e5b987c',1,'PresenZ::Shading::v7_0::PzBendRay::dDdx()']]],
+  ['dddy',['dDdy',['../struct_presen_z_1_1_camera_1_1v7__0_1_1_pz_camera_ray.html#aeb84bfd699fd4a7c535d38f19449e6b4',1,'PresenZ::Camera::v7_0::PzCameraRay::dDdy()'],['../struct_presen_z_1_1_shading_1_1v7__0_1_1_pz_bend_ray.html#aeb84bfd699fd4a7c535d38f19449e6b4',1,'PresenZ::Shading::v7_0::PzBendRay::dDdy()']]],
+  ['debug',['Debug',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#ae1c5184dc404edf057ed537bcfddef84ac909e86054cb6ad83c22bfc2b3e6e5b8',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['deprecated_20list',['Deprecated List',['../deprecated.html',1,'']]],
+  ['detect',['Detect',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#ae1c5184dc404edf057ed537bcfddef84a48a95ceab76284afa466622424eba555',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['detect_5freflection',['Detect_Reflection',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#ae1c5184dc404edf057ed537bcfddef84a9e72290cbba5243f4449f84168a3c99c',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['detectionrtfiltering',['DetectionRTFiltering',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a02c989de471ab67092a644aa9faf56df',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['detectionsafeguard',['DetectionSafeGuard',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#ad9f2e08d4f565bc8e1d21ceb48f50a72',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['detectsample_5ftransp',['DetectSample_transp',['../namespace_presen_z_1_1_detect_sample_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a4235bda2ada163773d83c4d1d6c75bc0',1,'PresenZ::DetectSample::PRESENZ_VERSION_NS']]],
+  ['dir',['dir',['../struct_presen_z_1_1_camera_1_1v7__0_1_1_pz_camera_ray.html#a7d4ae5b50b35b0b0e860ffe3192b05da',1,'PresenZ::Camera::v7_0::PzCameraRay::dir()'],['../struct_presen_z_1_1_shading_1_1v7__0_1_1_pz_bend_ray.html#a7d4ae5b50b35b0b0e860ffe3192b05da',1,'PresenZ::Shading::v7_0::PzBendRay::dir()']]],
+  ['dsg_5fdisabled',['DSG_disabled',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#ad9f2e08d4f565bc8e1d21ceb48f50a72ae31eaee77988d5953bff8791498e4cbd',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['dsg_5ferror',['DSG_error',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#ad9f2e08d4f565bc8e1d21ceb48f50a72aad47f101ab6a84163c86314fbfd1f195',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['dsg_5fwarning',['DSG_warning',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#ad9f2e08d4f565bc8e1d21ceb48f50a72a8695b246e9acde06807c0f763eeb028f',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['dst_5fglass',['DST_glass',['../namespace_presen_z_1_1_detect_sample_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a4235bda2ada163773d83c4d1d6c75bc0ae0e0d5fadce4b0933385ee555c8f7a53',1,'PresenZ::DetectSample::PRESENZ_VERSION_NS']]],
+  ['dst_5fopaque',['DST_opaque',['../namespace_presen_z_1_1_detect_sample_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a4235bda2ada163773d83c4d1d6c75bc0a764df783476834077c68894c4c3be2ef',1,'PresenZ::DetectSample::PRESENZ_VERSION_NS']]],
+  ['dst_5fstencilopaque',['DST_stencilOpaque',['../namespace_presen_z_1_1_detect_sample_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a4235bda2ada163773d83c4d1d6c75bc0a8e6ce9b9b4508261b44fbf3fdd3bcc5a',1,'PresenZ::DetectSample::PRESENZ_VERSION_NS']]],
+  ['dst_5fstenciltransp',['DST_stencilTransp',['../namespace_presen_z_1_1_detect_sample_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a4235bda2ada163773d83c4d1d6c75bc0a6e584910cdb113021898d02719561f31',1,'PresenZ::DetectSample::PRESENZ_VERSION_NS']]],
+  ['detection_20phase_20and_20render_20phase',['Detection phase and render phase',['../phases.html',1,'']]],
+  ['detection_20sample_20interface',['Detection Sample interface',['../group___pz_detect_sample_api.html',1,'']]]
 ];

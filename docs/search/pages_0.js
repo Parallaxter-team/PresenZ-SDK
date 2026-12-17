@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['_3a_20hair_20and_20animation_0',['Misc.: Hair and Animation',['../hair.html',1,'']]]
+  ['c_20api_20and_20python_20binding',['C API and Python binding',['../capi_python.html',1,'']]],
+  ['cryptomatte_20support',['Cryptomatte Support',['../cryptomatte.html',1,'']]]
 ];

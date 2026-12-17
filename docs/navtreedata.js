@@ -1,32 +1,31 @@
 /*
- @licstart  The following is the entire license notice for the JavaScript code in this file.
+@ @licstart  The following is the entire license notice for the
+JavaScript code in this file.
 
- The MIT License (MIT)
+Copyright (C) 1997-2017 by Dimitri van Heesch
 
- Copyright (C) 1997-2020 by Dimitri van Heesch
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
 
- Permission is hereby granted, free of charge, to any person obtaining a copy of this software
- and associated documentation files (the "Software"), to deal in the Software without restriction,
- including without limitation the rights to use, copy, modify, merge, publish, distribute,
- sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
- furnished to do so, subject to the following conditions:
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
 
- The above copyright notice and this permission notice shall be included in all copies or
- substantial portions of the Software.
+You should have received a copy of the GNU General Public License along
+with this program; if not, write to the Free Software Foundation, Inc.,
+51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
 
- THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
- BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
- NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
- DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
- @licend  The above is the entire license notice for the JavaScript code in this file
+@licend  The above is the entire license notice
+for the JavaScript code in this file
 */
 var NAVTREE =
 [
   [ "PresenZ SDK", "index.html", [
-    [ "PresenZ plugin SDK - Programmer Manual", "index.html#autotoc_md90", [
-      [ "Table of Contents", "index.html#autotoc_md91", null ]
+    [ "PresenZ plugin SDK - Programmer Manual", "index.html#autotoc_md93", [
+      [ "Table of Contents", "index.html#autotoc_md94", null ]
     ] ],
     [ "General flow", "flow.html", [
       [ "1.1 Detection Phase", "flow.html#autotoc_md0", null ],
@@ -73,14 +72,14 @@ var NAVTREE =
         [ "4.2.2 Casting Render Rays", "phases.html#autotoc_md29", null ],
         [ "4.2.3 Shading the Render Rays", "phases.html#autotoc_md30", null ],
         [ "4.2.4 Forwarding the shaded pixels to PresenZ", "phases.html#autotoc_md31", [
-          [ "Bucket Mode ON", "phases.html#autotoc_md32", null ]
+          [ "Bucket Mode ON", "phases.html#autotoc_md32", null ],
+          [ "Bucket Mode OFF", "phases.html#autotoc_md33", null ]
         ] ],
-        [ "4.2.5 Forwarding AOVs to PresenZ", "phases.html#autotoc_md33", null ]
+        [ "4.2.5 Forwarding AOVs to PresenZ", "phases.html#autotoc_md34", null ]
       ] ]
     ] ],
     [ "Threading and data management", "threading.html", [
-      [ "5.1 Internal Bucket system", "threading.html#autotoc_md34", [
-        [ "5.1.1 System Initialization", "threading.html#autotoc_md35", null ],
+      [ "5.1 Internal Bucket system", "threading.html#autotoc_md35", [
         [ "5.1.2 Bucket initialization/termination", "threading.html#autotoc_md36", [
           [ "Initialization", "threading.html#autotoc_md37", null ],
           [ "Termination", "threading.html#autotoc_md38", null ]
@@ -112,21 +111,8 @@ var NAVTREE =
         [ "8.2.2 Movement interpolation", "hair.html#autotoc_md54", null ]
       ] ]
     ] ],
-    [ "Render Samples", "samples.html", [
-      [ "9.1 Standard attributes", "samples.html#autotoc_md56", null ],
-      [ "9.2 Color and shading", "samples.html#autotoc_md58", null ],
-      [ "9.3 Special material handling", "samples.html#autotoc_md60", null ],
-      [ "9.4 Cryptomatte IDs", "samples.html#autotoc_md62", null ],
-      [ "9.5 Arbitrary Output Variables (AOVs)", "samples.html#autotoc_md64", null ],
-      [ "9.6 Construction pattern", "samples.html#autotoc_md65", null ]
-    ] ],
-    [ "Cryptomatte Support", "cryptomatte.html", [
-      [ "10.1 Overview", "cryptomatte.html#autotoc_md66", null ],
-      [ "10.2 Enabling Cryptomatte", "cryptomatte.html#autotoc_md67", null ],
-      [ "10.2 Extracting IDs in the shader", "cryptomatte.html#autotoc_md68", null ],
-      [ "10.4 Attaching IDs to render samples", "cryptomatte.html#autotoc_md69", null ],
-      [ "10.5 Writing manifests", "cryptomatte.html#autotoc_md70", null ]
-    ] ],
+    [ "Render Samples", "samples.html", null ],
+    [ "Cryptomatte Support", "cryptomatte.html", null ],
     [ "Implementation in Arnold", "arnold.html", [
       [ "11.1 Camera", "arnold.html#autotoc_md71", null ],
       [ "11.2 AOV shader", "arnold.html#autotoc_md72", null ],
@@ -141,6 +127,17 @@ var NAVTREE =
     ] ],
     [ "Implementation in Vray", "vray.html", [
       [ "12.1 Camera", "vray.html#autotoc_md81", [
+        [ "9.1 Standard attributes", "samples.html#autotoc_md56", null ],
+        [ "9.2 Color and shading", "samples.html#autotoc_md58", null ],
+        [ "9.3 Special material handling", "samples.html#autotoc_md60", null ],
+        [ "9.4 Cryptomatte IDs", "samples.html#autotoc_md62", null ],
+        [ "9.5 Arbitrary Output Variables (AOVs)", "samples.html#autotoc_md64", null ],
+        [ "9.6 Construction pattern", "samples.html#autotoc_md65", null ],
+        [ "10.1 Overview", "cryptomatte.html#autotoc_md66", null ],
+        [ "10.2 Enabling Cryptomatte", "cryptomatte.html#autotoc_md67", null ],
+        [ "10.2 Extracting IDs in the shader", "cryptomatte.html#autotoc_md68", null ],
+        [ "10.4 Attaching IDs to render samples", "cryptomatte.html#autotoc_md69", null ],
+        [ "10.5 Writing manifests", "cryptomatte.html#autotoc_md70", null ],
         [ "12.1.1 presenz_camera.h", "vray.html#autotoc_md82", null ],
         [ "12.1.2 presenz_camera.cpp", "vray.html#autotoc_md83", null ]
       ] ],
@@ -154,8 +151,10 @@ var NAVTREE =
       ] ]
     ] ],
     [ "Support", "support.html", null ],
+    [ "C API and Python binding", "capi_python.html", null ],
+    [ "SDK changelog", "changelog.html", null ],
     [ "Deprecated List", "deprecated.html", null ],
-    [ "Topics", "topics.html", "topics" ],
+    [ "Modules", "modules.html", "modules" ],
     [ "Namespace Members", "namespacemembers.html", [
       [ "All", "namespacemembers.html", "namespacemembers_dup" ],
       [ "Functions", "namespacemembers_func.html", "namespacemembers_func" ],
@@ -171,7 +170,7 @@ var NAVTREE =
         [ "All", "functions.html", "functions_dup" ],
         [ "Functions", "functions_func.html", null ],
         [ "Variables", "functions_vars.html", null ],
-        [ "Related Symbols", "functions_rela.html", null ]
+        [ "Related Functions", "functions_rela.html", null ]
       ] ]
     ] ],
     [ "Files", "files.html", [
@@ -181,6 +180,8 @@ var NAVTREE =
         [ "Functions", "globals_func.html", null ],
         [ "Variables", "globals_vars.html", null ],
         [ "Typedefs", "globals_type.html", null ],
+        [ "Enumerations", "globals_enum.html", null ],
+        [ "Enumerator", "globals_eval.html", null ],
         [ "Macros", "globals_defs.html", null ]
       ] ]
     ] ]
@@ -190,10 +191,12 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "_pz_all_8h.html",
-"functions_l.html",
-"group___pz_app_logger.html#ga47dccb155300c8d87d86a3084b5ed685",
-"hair.html",
-"threading.html#autotoc_md43"
+"_pz_geometry_api_8h.html#gaf1dc4035b5c9c73beba5738800539f0e",
+"capi_python.html#autotoc_md90",
+"group___pz_app_logger.html#ga3a6b9f40512f584e0e4f1576f0036d24",
+"group___render_sample.html#gac6d4b3917ec9e191eb9c4a28124ced49",
+"struct_noz_point2.html#a835f1c0ce95dc492d8ea80e9592900ce",
+"types_8h.html#a2327a82d65aadf63a9de949bccefacfb"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

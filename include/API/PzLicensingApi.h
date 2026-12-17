@@ -11,6 +11,11 @@ namespace PRESENZ_VERSION_NS {
 /// @return True if the license is acquired.
 presenz_plugin_sdk_EXPORT bool PzCheckoutLicense();
 
+/// @brief Same as PzCheckoutLicense(), but only logs on error when logSuccess is false (no "Licensing OK" message).
+/// @param[in] logSuccess log "Licensing OK" when the license is acquired.
+/// @return True if the license is acquired.
+presenz_plugin_sdk_EXPORT bool PzCheckoutLicense(bool logSuccess);
+
 /// @brief Function to return a PresenZ License.
 /// @return True if the license is returned.
 presenz_plugin_sdk_EXPORT bool PzCheckinLicense();

@@ -11,5 +11,6 @@ var namespace_presen_z =
     [ "Phase", "namespace_presen_z_1_1_phase.html", "namespace_presen_z_1_1_phase" ],
     [ "RenderSample", "namespace_presen_z_1_1_render_sample.html", "namespace_presen_z_1_1_render_sample" ],
     [ "Shading", "namespace_presen_z_1_1_shading.html", "namespace_presen_z_1_1_shading" ],
+    [ "Underscan", "namespace_presen_z_1_1_underscan.html", null ],
     [ "Util", "namespace_presen_z_1_1_util.html", "namespace_presen_z_1_1_util" ]
 ];

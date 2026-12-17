@@ -86,7 +86,7 @@ namespace PRESENZ_VERSION_NS {
 
     struct SaveDataStructure
     {
-        inline SaveDataStructure() : camera(0), isEstimated(false), isHair(false), isChaotic(false), isVolumetric(false), expSize(0), transpType(0), z(0.0f), minZ(0.0f), maxZ(NOZ_INFINITE), normal(0.0f), bestCam(0), pixelX(-1), pixelY(-1) {}
+        inline SaveDataStructure() : camera(0), isEstimated(false), isHair(false), isChaotic(false), isVolumetric(false), expSize(0), transpType(0), isThin(false), z(0.0f), minZ(0.0f), maxZ(NOZ_INFINITE), normal(0.0f), bestCam(0), pixelX(-1), pixelY(-1) {}
         uint8_t camera;
         bool isEstimated;
         bool isHair;
@@ -94,6 +94,7 @@ namespace PRESENZ_VERSION_NS {
         bool isVolumetric;
         uint8_t expSize;
         uint8_t transpType;
+        bool isThin; // PzDetectSample::isThin
         float z;
         float minZ; // Ray offset
         float maxZ; // Max distance to shot the ray
@@ -101,6 +102,7 @@ namespace PRESENZ_VERSION_NS {
         uint8_t bestCam; // regardless of occlusion and priorities.
         int pixelX;
         int pixelY;
+        uint32_t objectId = 0; // PzProcessDetectSampleWithObject, 0 = unknown
     };
 
     /// \brief Store the previous intersection along a camera ray
@@ -138,13 +140,17 @@ namespace PRESENZ_VERSION_NS {
     ///\brief PzDetectSample defines the structure of a detection sample. 
     struct PzDetectSample
     {
-        inline PzDetectSample() : isHair(false), isChaotic(false), isVolumetric(false), pixelX(0), pixelY(0), sampleIndex(0), transpType(DST_opaque) {}
+        inline PzDetectSample() : isHair(false), isChaotic(false), isVolumetric(false), isThin(false), pixelX(0), pixelY(0), sampleIndex(0), transpType(DST_opaque), isEnvironment(false) {}
 		/// Is the hit object tagged as hair.
         bool isHair;
         /// Is the hit object a chaotic geometry
         bool isChaotic;
         /// Is the hit object a volumetric
         bool isVolumetric;
+        /// Is the hit object a thin geometry: a sheet without thickness (paper, leaf, cloth) seen from both sides. With the
+        /// post detection, the plaques of thin geometry seen from the back are tagged to be shaded as their front side when
+        /// the front can be seen from the zone of view (DetectPlaqueInfo::isBackSide, PzIsBackSidePlaque).
+        bool isThin;
 		/// Render image x coordinate.
         int pixelX;
 		/// Render image y coordinate.
@@ -156,7 +162,11 @@ namespace PRESENZ_VERSION_NS {
 		/// Normal of the hit point in the sample coordinates (see PzSetSampleSpace(Space renderSpace)).
         NozPoint hitNormal;
 		/// Hitpoint  in the sample coordinates (see PzSetSampleSpace(Space renderSpace)).
-        NozPoint hitPoint; 
+        NozPoint hitPoint;
+        /// The ray hit the environment (sky, infinite light): hitPoint is on a sphere around the ZOV (or at the
+        /// renderer's max distance). With the post detection, the ones far enough to show no parallax between the
+        /// cameras skip the post filter: one plaque per pixel, for the best ranked camera that saw the environment there.
+        bool isEnvironment;
     };
 
 	/// \brief During the detection phase, ray intersections need to be notified to PresenZ through PzProcessDetectSample(). This function needs to be called for each
@@ -175,6 +185,17 @@ namespace PRESENZ_VERSION_NS {
     /// @param[in] sample The PzDetectSample 
     /// @return RGBA values of the sample
     presenz_plugin_sdk_EXPORT NozRGBA PzProcessDetectSample(RayTestInterface* intfPtr, const PzDetectSample& sample);
+
+    /// \brief PzProcessDetectSample() with the identifier of the hit object (a hash of its name: the same for all its hits and
+    /// stable from frame to frame). Used for the thin geometry (PzDetectSample::isThin): with the post detection, each thin
+    /// object is shaded as one side, its front if its front can be seen from the zone of view, its back otherwise. 0 (what
+    /// PzProcessDetectSample() gives) is an unknown object: its thin plaques choose their side one by one.
+    /// This version of the call should be used if you are using the PresenZ bucket system.
+    presenz_plugin_sdk_EXPORT NozRGBA PzProcessDetectSampleWithObject(RayTestInterface* intfPtr, const PzDetectSample& sample, const size_t& threadIndex, uint32_t objectId);
+
+    /// \brief PzProcessDetectSample() with the identifier of the hit object, see above.
+    /// This version of the call should be used if you don't use the PresenZ bucket system.
+    presenz_plugin_sdk_EXPORT NozRGBA PzProcessDetectSampleWithObject(RayTestInterface* intfPtr, const PzDetectSample& sample, uint32_t objectId);
     //////////////////////////////////////////////////////////////////////////
     
     //////////////////////////////////////////////////////////////////////////
@@ -237,6 +258,16 @@ namespace PRESENZ_VERSION_NS {
 
     presenz_plugin_sdk_EXPORT
         PzResult PzFlushStorage(PzDetectDataStructureStorage* storage);
+
+    /**
+    * @brief Flushes the records of several storages at once (the pixels of a block of the tile).
+    *
+    * A flush writes its records to the file of their camera, one write per camera: with the storages of many
+    * pixels in one flush each write takes the hits of all of them instead of the few of one pixel, and the
+    * threads flushing a tile stop contending for the files.
+    */
+    presenz_plugin_sdk_EXPORT
+        PzResult PzFlushStorages(PzDetectDataStructureStorage* const* storages, size_t count);
 
     presenz_plugin_sdk_EXPORT NozPoint PzGetScanCam(int i);
 /// \}	

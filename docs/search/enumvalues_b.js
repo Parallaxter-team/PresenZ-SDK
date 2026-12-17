@@ -1,4 +1,29 @@
 var searchData=
 [
-  ['object_0',['object',['../namespace_presen_z_1_1_cryptomatte_1_1v5__0.html#a7a7eaab162f0d2b949603d600f496164acf7088fae10ac1c888296c6abe135276',1,'PresenZ::Cryptomatte::v5_0']]]
+  ['prz_5fboth',['PRZ_BOTH',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a36a74ae11377f0edba8dcb5070390a4daf1fb663f950f6e485ca1a18bf9d3f2ee',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['prz_5fcubemap',['PRZ_Cubemap',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a5173dd1a9d71b3b0b95174749892eaaca0a336187cc038131001d5b47ffce6942',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['prz_5fhomogeneouscubemap',['PRZ_HomogeneousCubemap',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a5173dd1a9d71b3b0b95174749892eaaca5c10f57f5cc1382e74d1660b6b6964d9',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['prz_5fopaque',['PRZ_OPAQUE',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a36a74ae11377f0edba8dcb5070390a4da9d90fb508b0f83e7938ec40d18de14a9',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['prz_5fregular',['PRZ_REGULAR',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a36a74ae11377f0edba8dcb5070390a4da7dd4b95e541632ef996ef1aeaf346dcc',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['prz_5ftransp',['PRZ_TRANSP',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a36a74ae11377f0edba8dcb5070390a4da207fada585bc6f4ef37fcc78adff9960',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['pt_5fcallback',['PT_callback',['../namespace_presen_z_1_1_logger_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a797e8f0ee9ab4aad21b8a9ea23c5f457acaf60b4e231ce8756cb9b57c064a3a95',1,'PresenZ::Logger::PRESENZ_VERSION_NS']]],
+  ['pt_5fhorizontal',['PT_horizontal',['../namespace_presen_z_1_1_logger_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a797e8f0ee9ab4aad21b8a9ea23c5f457a4f0a6ba6e309e3fb8dc9bf26cf975820',1,'PresenZ::Logger::PRESENZ_VERSION_NS']]],
+  ['pt_5fvertical',['PT_vertical',['../namespace_presen_z_1_1_logger_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a797e8f0ee9ab4aad21b8a9ea23c5f457acf64a7a93c17e0fb483f1256a33e13f9',1,'PresenZ::Logger::PRESENZ_VERSION_NS']]],
+  ['pz_5ferr_5fbuffer_5ftoo_5fsmall',['PZ_ERR_BUFFER_TOO_SMALL',['../namespace_presen_z.html#abedd46054ca64684c9af1a67f09dee43adf88cd666fae07baf71a9303d1c2ca69',1,'PresenZ']]],
+  ['pz_5ferr_5finternal',['PZ_ERR_INTERNAL',['../namespace_presen_z.html#abedd46054ca64684c9af1a67f09dee43a67faef9a07beb21884e4a9818e141e79',1,'PresenZ']]],
+  ['pz_5ferr_5finvalid_5fargument',['PZ_ERR_INVALID_ARGUMENT',['../namespace_presen_z.html#abedd46054ca64684c9af1a67f09dee43a745aa80e1c7e995f2be912f368cf8864',1,'PresenZ']]],
+  ['pz_5ferr_5fnot_5fready',['PZ_ERR_NOT_READY',['../namespace_presen_z.html#abedd46054ca64684c9af1a67f09dee43ab93f9011b58986f8f06a3d11d7b6da24',1,'PresenZ']]],
+  ['pz_5ferr_5fout_5fof_5fmemory',['PZ_ERR_OUT_OF_MEMORY',['../namespace_presen_z.html#abedd46054ca64684c9af1a67f09dee43a27fca8f5be4f02a8eb0aa05159864423',1,'PresenZ']]],
+  ['pz_5flive_5fbegin',['PZ_LIVE_BEGIN',['../_pz_live_stream_8h.html#ae694859ceaeec16261aa006eeb23c85fa356bd6d4b86b08f4a11d9ec6e5a3899d',1,'PzLiveStream.h']]],
+  ['pz_5flive_5fcolor',['PZ_LIVE_COLOR',['../_pz_live_stream_8h.html#ae694859ceaeec16261aa006eeb23c85fa0c1462d660ddd8b987add230efb449dd',1,'PzLiveStream.h']]],
+  ['pz_5flive_5fend',['PZ_LIVE_END',['../_pz_live_stream_8h.html#ae694859ceaeec16261aa006eeb23c85fae9ab9fee831fe5e0299b44014a84624e',1,'PzLiveStream.h']]],
+  ['pz_5flive_5flog',['PZ_LIVE_LOG',['../_pz_live_stream_8h.html#ae694859ceaeec16261aa006eeb23c85fa818741bc109581d80d7977cbf88ad82d',1,'PzLiveStream.h']]],
+  ['pz_5flive_5fphase_5fdetect',['PZ_LIVE_PHASE_DETECT',['../_pz_live_stream_8h.html#a72a7d35d02b10a72646e125ae6b90558ad0c24018064f55a00d4e9c9687d0c08c',1,'PzLiveStream.h']]],
+  ['pz_5flive_5fphase_5frender',['PZ_LIVE_PHASE_RENDER',['../_pz_live_stream_8h.html#a72a7d35d02b10a72646e125ae6b90558ae894ad990909290d54b5053a80b74684',1,'PzLiveStream.h']]],
+  ['pz_5flive_5fsamples',['PZ_LIVE_SAMPLES',['../_pz_live_stream_8h.html#ae694859ceaeec16261aa006eeb23c85fa80a550f50c9011c4fa48e975c219cf3a',1,'PzLiveStream.h']]],
+  ['pz_5flive_5fstatus',['PZ_LIVE_STATUS',['../_pz_live_stream_8h.html#ae694859ceaeec16261aa006eeb23c85fa91b09fbbbf6897ed60e6d46267637f53',1,'PzLiveStream.h']]],
+  ['pz_5fok',['PZ_OK',['../namespace_presen_z.html#abedd46054ca64684c9af1a67f09dee43aa2e0061c6770295ad23b568d4cec1d83',1,'PresenZ']]],
+  ['pz_5fproj_5fcubemap',['PZ_PROJ_Cubemap',['../namespace_presen_z_1_1_camera_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a83c1d45e6a6bd918a8884402a25c88dba9d0e913be51795c0c9fe5b11dc33e825',1,'PresenZ::Camera::PRESENZ_VERSION_NS']]],
+  ['pz_5fproj_5fecospherical',['PZ_PROJ_EcoSpherical',['../namespace_presen_z_1_1_camera_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a83c1d45e6a6bd918a8884402a25c88dba88de89d342fa22ace866c175da9f0929',1,'PresenZ::Camera::PRESENZ_VERSION_NS']]],
+  ['pz_5fproj_5fhomogeneouscubemap',['PZ_PROJ_HomogeneousCubemap',['../namespace_presen_z_1_1_camera_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a83c1d45e6a6bd918a8884402a25c88dba5e646ee7883fa55eb8781c4fe936ec1f',1,'PresenZ::Camera::PRESENZ_VERSION_NS']]]
 ];

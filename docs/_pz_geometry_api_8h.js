@@ -1,9 +1,11 @@
 var _pz_geometry_api_8h =
 [
-    [ "PzCheckProximityStrict", "_pz_geometry_api_8h.html#gad777ed53f6f9b70e215acfbdcf4bb583", null ],
-    [ "PzComputeClusterNormalVariance", "_pz_geometry_api_8h.html#ga66b7a126d2886e9b6eb313a21d6eb2fd", null ],
-    [ "PzFitAndValidatePlane", "_pz_geometry_api_8h.html#gadf61929f424e3ed009774c061c26b569", null ],
-    [ "PzFitPlaneFromPoints", "_pz_geometry_api_8h.html#ga3a61e6b7f5249bb1db4e17b3191a7173", null ],
-    [ "PzGetPlaneIntersect", "_pz_geometry_api_8h.html#ga4d9d32b0a0eac3cc531840bf237944c1", null ],
-    [ "PzJenksBestSplit", "_pz_geometry_api_8h.html#ga965eaeb0aff2d20d931bd7ed873ff7e9", null ]
+    [ "PzCheckProximityStrict", "_pz_geometry_api_8h.html#ga4317134507cc3417525f57e51b6af3ac", null ],
+    [ "PzComputeClusterNormalVariance", "_pz_geometry_api_8h.html#gaa2c3759505fb088a128ec28c60841f38", null ],
+    [ "PzFitAndValidatePlane", "_pz_geometry_api_8h.html#ga94b77c2500ed8b06347a9a66758633a0", null ],
+    [ "PzFitPlaneFromPoints", "_pz_geometry_api_8h.html#gaf1dc4035b5c9c73beba5738800539f0e", null ],
+    [ "PzGetPlaneIntersect", "_pz_geometry_api_8h.html#gaf4b01630dcd815be05f979bc3fd194b0", null ],
+    [ "PzGetUnderscanLvl", "_pz_geometry_api_8h.html#gabe936c1726ff7d7213e694a9d0665010", null ],
+    [ "PzGetUnderscanPointOrigin", "_pz_geometry_api_8h.html#ga9aa9e56c3af9b568107c7e339db8c0ae", null ],
+    [ "PzJenksBestSplit", "_pz_geometry_api_8h.html#ga4414fb259d1bc6904a620d2ff97dc59e", null ]
 ];

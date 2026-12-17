@@ -140,9 +140,13 @@ function(presenz_sdk_set_runtime_props tgt bin_dir)
   # default, can be overridden via cache if your name differs
   set(_rt "")
   if(WIN32)
-    set(_rt "presenz.dll")
+    set(_rt "PresenZ.dll")  # OUTPUT_NAME of the SDK target; the copies keep this spelling
     # If actual file differs, allow override:
     set(PRESENZ_SDK_RUNTIME_NAME_WIN "${_rt}" CACHE STRING "Override SDK runtime name on Windows")
+    if(PRESENZ_SDK_RUNTIME_NAME_WIN STREQUAL "presenz.dll")
+      # old default: Windows found the file anyway, but the packages got a lower case presenz.dll
+      set(PRESENZ_SDK_RUNTIME_NAME_WIN "${_rt}" CACHE STRING "Override SDK runtime name on Windows" FORCE)
+    endif()
     set(_rt "${PRESENZ_SDK_RUNTIME_NAME_WIN}")
   elseif(APPLE)
     set(_rt "libPresenZ.dylib")

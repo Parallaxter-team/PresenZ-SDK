@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['logging_20interface_0',['Logging interface',['../group___pz_app_logger.html',1,'']]]
+  ['render_20sample_20interface',['Render Sample interface',['../group___render_sample.html',1,'']]]
 ];

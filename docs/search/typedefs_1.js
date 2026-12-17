@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['getmaterialnamecallback_0',['GetMaterialnameCallback',['../namespace_presen_z_1_1_cryptomatte_1_1v5__0.html#ac7738b5ad9d48c8d82859e1590875634',1,'PresenZ::Cryptomatte::v5_0']]],
-  ['getnodenamecallback_1',['GetNodenameCallback',['../namespace_presen_z_1_1_cryptomatte_1_1v5__0.html#a5c1e61fb988c0d4feeadf62ac9d58f1b',1,'PresenZ::Cryptomatte::v5_0']]]
+  ['getmaterialnamecallback',['GetMaterialnameCallback',['../namespace_presen_z_1_1_cryptomatte_1_1v7__0.html#a7fb97d55c016fda7df5dd34be8d6624c',1,'PresenZ::Cryptomatte::v7_0']]],
+  ['getnodenamecallback',['GetNodenameCallback',['../namespace_presen_z_1_1_cryptomatte_1_1v7__0.html#a915d27174a522445f0336a21e1285840',1,'PresenZ::Cryptomatte::v7_0']]]
 ];

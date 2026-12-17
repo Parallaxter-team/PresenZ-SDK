@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['general_20flow_0',['General flow',['../flow.html',1,'']]]
+  ['renderer_20requirements_20_26_20recommendations',['Renderer requirements &amp; recommendations',['../requirements.html',1,'']]],
+  ['render_20samples',['Render Samples',['../samples.html',1,'']]]
 ];

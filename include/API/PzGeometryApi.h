@@ -75,6 +75,44 @@ presenz_plugin_sdk_EXPORT bool PzCheckProximityStrict(float zMin, float zMax, fl
 /// into values[0..result] and values[result+1..count-1]. Returns 0 if count <= 1.
 presenz_plugin_sdk_EXPORT int PzJenksBestSplit(const float* values, int count);
 
+}
+using namespace PRESENZ_VERSION_NS;
+}
+
+namespace Underscan {
+    namespace PRESENZ_VERSION_NS {
+/// @brief Determines the appropriate underscan level for a point based on the camera position, surface geometry, resolution, and underscan settings.
+/// @param[in] zovScale zov scale factors.
+/// @param[in] cameraPosition Camera position in world space.
+/// @param[in] underscanFactors Underscan subdivision factors used to select the level.
+/// @param[in] underscanCount Number of entries in underscanFactors.
+/// @param[in] projectionMode Camera projection mode.
+/// @param[in] resolutionX Horizontal image resolution.
+/// @param[in] resolutionY Vertical image resolution.
+/// @param[in] posx Pixel X coordinate.
+/// @param[in] posy Pixel Y coordinate.
+/// @param[in] z Depth of the point relative to the camera.
+/// @param[in] normal Surface normal at the point.
+/// @param[in] minDistToSurface Minimum allowed distance to the surface.
+/// @param[in] angleMult Multiplier applied by dividing the underscan level selection thresholds; it does not affect underscanInflationFactor.
+/// @param[out] underscanInflationFactor Ratio between the base underscan cone and the constrained cone/ellipse, excluding angleMult.
+/// @return The selected underscan level.
+
+presenz_plugin_sdk_EXPORT uint32_t PzGetUnderscanLvl(const NozPoint& zovScale, const NozPoint& cameraPosition, const int32_t* underscanFactors, int32_t underscanCount, const int projectionMode, const int resolutionX, const int resolutionY,
+    const int posx, const int posy, const float z, const NozVector& normal,
+    const float minDistToSurface, const float angleMult,
+    float& underscanInflationFactor      
+);
+
+/// @brief Computes an underscan point origin by moving from the origin toward a point while keeping the result inside the ZOV bounding box.
+/// @param[in] zovScale ZOV scale factors defining the bounding box.
+/// @param[in] pzPt Position of the point in the coordinate space of the ZOV. Defines the ray direction from the origin toward the point.
+/// @param[in] minDistToSurface Minimum distance to maintain from the point along the ray toward the origin.
+/// @return The computed underscan point origin, clamped to the ZOV bounding box along the ray from the origin toward pzPt.
+presenz_plugin_sdk_EXPORT NozPoint PzGetUnderscanPointOrigin(const NozPoint& zovScale, const NozPoint& pzPt, const float minDistToSurface);
+
+
+
 /// \}
 
 }

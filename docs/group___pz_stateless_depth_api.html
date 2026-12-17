@@ -30,7 +30,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">PresenZ SDK
-   &#160;<span id="projectnumber">6.0.0</span>
+   &#160;<span id="projectnumber">7.0.0</span>
    </div>
   </td>
  </tr>
@@ -98,25 +98,25 @@ $(document).ready(function(){initNavTree('group___pz_stateless_depth_api.html','
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ga0f74a3b22092a8b9397a52c2705ed36e"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_stateless_depth_api.html#ga0f74a3b22092a8b9397a52c2705ed36e">PzAngle16ToDepth</a> (int angle16)</td></tr>
-<tr class="memdesc:ga0f74a3b22092a8b9397a52c2705ed36e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decode a 15-bit atan-quantized value back into a depth, in cm.  <a href="group___pz_stateless_depth_api.html#ga0f74a3b22092a8b9397a52c2705ed36e">More...</a><br /></td></tr>
-<tr class="separator:ga0f74a3b22092a8b9397a52c2705ed36e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gac577fbbef0d61604fb2d6395948421ad"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_stateless_depth_api.html#gac577fbbef0d61604fb2d6395948421ad">PzDepthToAngle16</a> (float z)</td></tr>
-<tr class="memdesc:gac577fbbef0d61604fb2d6395948421ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encode a depth (in cm) into a 15-bit atan-quantized value, refined to pick the closest of the two candidate quantization steps that straddle the input depth.  <a href="group___pz_stateless_depth_api.html#gac577fbbef0d61604fb2d6395948421ad">More...</a><br /></td></tr>
-<tr class="separator:gac577fbbef0d61604fb2d6395948421ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga3a7affc4db5872c38606f7fa8da9253e"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_stateless_depth_api.html#ga3a7affc4db5872c38606f7fa8da9253e">PzAngle16ToDepth</a> (int angle16)</td></tr>
+<tr class="memdesc:ga3a7affc4db5872c38606f7fa8da9253e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decode a 15-bit atan-quantized value back into a depth, in cm.  <a href="group___pz_stateless_depth_api.html#ga3a7affc4db5872c38606f7fa8da9253e">More...</a><br /></td></tr>
+<tr class="separator:ga3a7affc4db5872c38606f7fa8da9253e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaa322ce9869e60c7e053252127673733c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_stateless_depth_api.html#gaa322ce9869e60c7e053252127673733c">PzDepthToAngle16</a> (float z)</td></tr>
+<tr class="memdesc:gaa322ce9869e60c7e053252127673733c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encode a depth (in cm) into a 15-bit atan-quantized value, refined to pick the closest of the two candidate quantization steps that straddle the input depth.  <a href="group___pz_stateless_depth_api.html#gaa322ce9869e60c7e053252127673733c">More...</a><br /></td></tr>
+<tr class="separator:gaa322ce9869e60c7e053252127673733c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <p><a class="el" href="namespace_presen_z.html">PresenZ</a> encodes depth (in cm) as a 15-bit quantized angle (atan-space), so that depth precision scales with angular resolution instead of linear distance. </p>
 <p>These helpers expose that codec directly, without needing a <a class="el" href="namespace_presen_z.html">PresenZ</a> <a class="el" href="namespace_presen_z_1_1_phase.html">Phase</a> context. </p>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="ga0f74a3b22092a8b9397a52c2705ed36e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0f74a3b22092a8b9397a52c2705ed36e">&#9670;&nbsp;</a></span>PzAngle16ToDepth()</h2>
+<a id="ga3a7affc4db5872c38606f7fa8da9253e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3a7affc4db5872c38606f7fa8da9253e">&#9670;&nbsp;</a></span>PzAngle16ToDepth()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float PresenZ::Camera::v6_0::PzAngle16ToDepth </td>
+          <td class="memname">float PresenZ::Camera::v7_0::PzAngle16ToDepth </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>angle16</em></td><td>)</td>
@@ -136,14 +136,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="gac577fbbef0d61604fb2d6395948421ad"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac577fbbef0d61604fb2d6395948421ad">&#9670;&nbsp;</a></span>PzDepthToAngle16()</h2>
+<a id="gaa322ce9869e60c7e053252127673733c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa322ce9869e60c7e053252127673733c">&#9670;&nbsp;</a></span>PzDepthToAngle16()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int PresenZ::Camera::v6_0::PzDepthToAngle16 </td>
+          <td class="memname">int PresenZ::Camera::v7_0::PzDepthToAngle16 </td>
           <td>(</td>
           <td class="paramtype">float&#160;</td>
           <td class="paramname"><em>z</em></td><td>)</td>

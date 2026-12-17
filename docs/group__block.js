@@ -1,8 +1,8 @@
 var group__block =
 [
-    [ "PzGetBlockCountFromRenderingResolution", "group__block.html#ga609b42d5467dc54fd3d21aa985d6f61b", null ],
-    [ "PzGetBlockCountFromRenderingResolution", "group__block.html#ga989a5ae90073e6087019f9ef1e84a34f", null ],
-    [ "PzGetDetectPhaseFileFromPresenZContext", "group__block.html#ga947145894fb088e53738615f4f00d177", null ],
-    [ "PzGetRenderingResolutionFromBlockCount", "group__block.html#gaaf9bfd4be4eeb12fdc3f18112df6a221", null ],
-    [ "PzSetDetectPhaseOverride", "group__block.html#ga963aa1bae280a2e95adda353725bcc9a", null ]
+    [ "PzGetBlockCountFromRenderingResolution", "group__block.html#ga5cafe4f048da6b359c3a2e771f00f7b1", null ],
+    [ "PzGetBlockCountFromRenderingResolution", "group__block.html#gae98561ea8563915cce2b9a787a73a4eb", null ],
+    [ "PzGetDetectPhaseFileFromPresenZContext", "group__block.html#ga73dad54e801ed4367ff392a2991f7a1d", null ],
+    [ "PzGetRenderingResolutionFromBlockCount", "group__block.html#ga102d635fe91a5fc1da2ffbcd3026436b", null ],
+    [ "PzSetDetectPhaseOverride", "group__block.html#ga2c88410fcaa634c64093927e479fa336", null ]
 ];

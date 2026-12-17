@@ -127,7 +127,7 @@ namespace PresenZ {
             presenz_plugin_sdk_EXPORT void PzSetVolumeDepth(const int& depth = 9);
 
             /// @brief Set the resolution of frustrum. By default, it's set to 8x8 square.
-            /// @param[in] resolution resolution of the foxtrum
+            /// @param[in] resolution resolution of the foxtrum. Must be 1, 2, 4 or 8 (it must divide the cube face size); other values are rejected.
             presenz_plugin_sdk_EXPORT void PzSetFroxtrumResolution(const int& resolution = 8);
 
             /// @brief Set the offset (in units) of the center of the Zone of View.
@@ -214,6 +214,14 @@ namespace PresenZ {
             /// @param[in] enabled true if the SDK will do the check.
             presenz_plugin_sdk_EXPORT void PzSetSampleChecker(const bool& enabled = false);
 
+            /// @brief Declare if the pixels of the render phase merge their samples as they come, instead of keeping all of them
+            /// until the pixel is filtered. The memory of the render then does not grow with its samples per pixel (4 to 5 times less at
+            /// 256 samples per pixel) and the filter is faster. The plaques are the ones of the usual merge or finer (a few percent more),
+            /// with the same colours, AOVs and ratio. The hair pixels keep their samples. Off by default.
+            /// Must be set before the phase begins (the storages are made from it, PzCreateStorageGroup). Has no effect on the other phases.
+            /// @param[in] enabled true to merge the samples as they come.
+            presenz_plugin_sdk_EXPORT void PzSetStreamingSamplesMerge(const bool& enabled = false);
+
             /// @brief Set the width and height for each render bucket.
             /// @param[in] width The width of the bucket.
             /// @param[in] height The height of the bucket.
@@ -253,7 +261,12 @@ namespace PresenZ {
 
             /// @brief lower the PresenZ definition by x2, x6 or x24 to prevent having points below a predefined size  
             /// @param[in] idealPointsize The desired target size of the point, in (cm)
-            presenz_plugin_sdk_EXPORT void PzSetIdealPointSizeTarget(const double& idealPointsize);
+            //presenz_plugin_sdk_EXPORT void PzSetIdealPointSizeTarget(const double& idealPointsize);
+
+            /// @brief Configures the distance and angular expansion used to extend a point's render region over the surface.
+            /// @param[in] minimumDistance Minimum distance to the surface.
+            /// @param[in] angleMultiplier Multiplier applied to the underscan angle.
+            presenz_plugin_sdk_EXPORT void PzSetUnderscanParameters(const float& minimumDistance, const float& angleMultiplier = 1.0f);
 
             /// @brief Detection saveguard. trigger a safeguard action when the number of detect block is above blockNumber
             presenz_plugin_sdk_EXPORT void PzSetDetectionSaveguard(const float& blockNumber = 8.0, unsigned char DSG_ORedFlags = DSG_error);
@@ -268,6 +281,12 @@ namespace PresenZ {
             /// If not set the PZ SDK will use the default 1.5cm
             /// @param[in] minimumDistance : in cm. Cannot be below 1.5 cm
             presenz_plugin_sdk_EXPORT void PzSetDetectionMinimumDistance(double minimumDistance);
+
+            /// @brief Post detection (on by default): the detection records every hit as it is, without probe rays,
+            /// and chooses the camera of every hit after the render, before the usual detection filters. Off: the
+            /// cameras are chosen during the render (probing).
+            /// @param[in] enabled Turns post detection on/off.
+            presenz_plugin_sdk_EXPORT void PzSetPostDetection(const bool& enabled = true);
             //////////////////////////////////////////////////////////////////////////
             //////////////////////////////////////////////////////////////////////////
             //////////////////////////////////////////////////////////////////////////

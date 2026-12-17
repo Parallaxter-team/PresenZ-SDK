@@ -8,6 +8,7 @@ var constant_8h =
     [ "NOZ_MAXRAYBACK", "constant_8h.html#a0011cc75d3ff088d6e8e1f2be9c598a9", null ],
     [ "NOZ_PI", "constant_8h.html#a9d77c754defa2d2117b56024afbb9dab", null ],
     [ "NOZ_PIOVER2", "constant_8h.html#a88b23818739d4338c92555d818b9ab02", null ],
+    [ "NOZ_PIOVER4", "constant_8h.html#a8b7f8bceddeb787b3bbbbcc35a93c988", null ],
     [ "NOZ_PITIMES2", "constant_8h.html#a149f8428f4c406d362ab4fae826285e0", null ],
     [ "NOZ_RTOD", "constant_8h.html#a1b576d4e6830e14dbb78f779100b4c58", null ],
     [ "NOZ_SQRT2", "constant_8h.html#a74c9d8936e633e779d37157592977546", null ],

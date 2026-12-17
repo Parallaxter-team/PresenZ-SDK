@@ -195,6 +195,15 @@ namespace PRESENZ_VERSION_NS {
     /// @return True or false depending if the object need to be evaluated. If not, the computed sample should be RGBA(0,0,0,0).
     presenz_plugin_sdk_EXPORT bool PzIsValidEyeEvaluation(bool prz_tag_stereo = false);
 
+    /// rief Query PresenZ to know if the current location is on the back side of a surface seen from both sides (a sheet
+    /// without thickness). The detection gave the plaque to a camera that sees the back of the surface while a camera facing
+    /// its front sees it too: the shading should be the one of the front side, the side away from the camera ray.
+    /// @param[in] pixelX X coordinate of the pixel (rendered, like PzIsValidEvaluation).
+    /// @param[in] pixelY Y coordinate of the pixel (rendered, like PzIsValidEvaluation).
+    /// @param[in] hitDistance Distance between the ray origin (the camera) and the current shading point.
+    /// @return True if the plaque of the pixel is tagged and the hit is at its depth.
+    presenz_plugin_sdk_EXPORT bool PzIsBackSidePlaque(const int &pixelX, const int &pixelY, const double &hitDistance);
+
     /// \brief Get the X/Y position in [0,1[ inside the rendered pixel.
     /// @param[in] pixelX X coordinate of the pixel (rendered, like PzIsValidEvaluation).
     /// @param[in] pixelY Y coordinate of the pixel (rendered, like PzIsValidEvaluation).

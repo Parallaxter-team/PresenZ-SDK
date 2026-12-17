@@ -1,20 +1,11 @@
 var searchData=
 [
-  ['4_201_201_20requirements_0',['4.1.1 Requirements',['../phases.html#autotoc_md23',1,'']]],
-  ['4_201_202_20casting_20detection_20rays_1',['4.1.2 Casting Detection Rays',['../phases.html#autotoc_md24',1,'']]],
-  ['4_201_203_20creating_20a_20hit_20test_20callback_20function_2',['4.1.3 Creating a hit test callback function',['../phases.html#autotoc_md25',1,'']]],
-  ['4_201_203_20passing_20the_20hit_20test_20callback_20function_20to_20presenz_3',['4.1.3 Passing the hit test callback function to PresenZ',['../phases.html#autotoc_md26',1,'']]],
-  ['4_201_20detection_20phase_4',['4.1 Detection phase',['../phases.html#autotoc_md22',1,'']]],
-  ['4_202_201_20requirements_5',['4.2.1 Requirements',['../phases.html#autotoc_md28',1,'']]],
-  ['4_202_202_20casting_20render_20rays_6',['4.2.2 Casting Render Rays',['../phases.html#autotoc_md29',1,'']]],
-  ['4_202_203_20shading_20the_20render_20rays_7',['4.2.3 Shading the Render Rays',['../phases.html#autotoc_md30',1,'']]],
-  ['4_202_204_20forwarding_20the_20shaded_20pixels_20to_20presenz_8',['4.2.4 Forwarding the shaded pixels to PresenZ',['../phases.html#autotoc_md31',1,'']]],
-  ['4_202_205_20forwarding_20aovs_20to_20presenz_9',['4.2.5 Forwarding AOVs to PresenZ',['../phases.html#autotoc_md33',1,'']]],
-  ['4_202_20render_20phase_10',['4.2 Render phase',['../phases.html#autotoc_md27',1,'']]],
-  ['4_20ability_20to_20redefine_20ray_20origin_20direction_20and_20optionally_20derivatives_11',['2.1.4 Ability to redefine ray origin/direction (and optionally derivatives)',['../requirements.html#autotoc_md7',1,'']]],
-  ['4_20attaching_20ids_20to_20render_20samples_12',['10.4 Attaching IDs to render samples',['../cryptomatte.html#autotoc_md69',1,'']]],
-  ['4_20cryptomatte_20ids_13',['9.4 Cryptomatte IDs',['../samples.html#autotoc_md62',1,'']]],
-  ['4_20phase_20begin_20and_20termination_14',['3.4 Phase Begin and Termination',['../init_termination.html#autotoc_md21',1,'']]],
-  ['4_20serializing_20buckets_20for_20distributed_20rendering_15',['5.1.4 Serializing buckets for distributed rendering',['../threading.html#autotoc_md42',1,'']]],
-  ['4_20volume_20shader_16',['11.4 Volume shader',['../arnold.html#autotoc_md74',1,'']]]
+  ['b',['b',['../union_presen_z_1_1_render_sample_1_1v7__0_1_1_a_o_v_data.html#a9c67fe724294816aca4adddf8255fece',1,'PresenZ::RenderSample::v7_0::AOVData::b()'],['../union_presen_z_1_1_render_sample_1_1v7__0_1_1_a_o_v_data_filtered.html#a9c67fe724294816aca4adddf8255fece',1,'PresenZ::RenderSample::v7_0::AOVDataFiltered::b()'],['../struct_noz_l_a_b.html#a83fc1af92e29717b4513d121b0c72c7d',1,'NozLAB::b()'],['../struct_noz_r_g_b.html#a83fc1af92e29717b4513d121b0c72c7d',1,'NozRGB::b()'],['../struct_noz_r_g_b_a.html#a83fc1af92e29717b4513d121b0c72c7d',1,'NozRGBA::b()']]],
+  ['bestcam',['bestCam',['../struct_presen_z_1_1_detect_sample_1_1v7__0_1_1_save_data_structure.html#a1cdedf2e87044c140c64183314f9d522',1,'PresenZ::DetectSample::v7_0::SaveDataStructure']]],
+  ['blackman_5fharris',['Blackman_Harris',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a05ab1dab49f374c18498f9f4cf9e35eca51adab3ac28b3ede8fe08674500e0489',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['block_20interface',['Block interface',['../group__block.html',1,'']]],
+  ['blockcount',['blockCount',['../struct_presen_z_1_1_phase_1_1v7__0_1_1_pz_resolution_param.html#a0f20dd08f38b353a8462dbdb5c64f48c',1,'PresenZ::Phase::v7_0::PzResolutionParam']]],
+  ['bool',['BOOL',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#add16db84a471b163119fa85bfa9df0fdae663dbb8f8244e122acb5bd6b2c216e1',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['box',['Box',['../namespace_presen_z_1_1_phase_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a05ab1dab49f374c18498f9f4cf9e35eca2e9b74cea3051078ef75257fb1663dfd',1,'PresenZ::Phase::PRESENZ_VERSION_NS']]],
+  ['bucket_20interface',['Bucket interface',['../group__bucket_a_p_i.html',1,'']]]
 ];

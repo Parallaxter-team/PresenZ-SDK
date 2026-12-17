@@ -90,9 +90,14 @@ presenz_plugin_sdk_EXPORT bool PzFlushSamplesToFile(const PresenZ::DetectSample:
 /// @return true if everything went fine
 presenz_plugin_sdk_EXPORT bool PzFlushSamplesToFile(const PresenZ::RenderSample::PzFilteredSample* samples, size_t count);
 
-/// @brief This will go through all buckets and write any contained data to disk. Use this if the application is 
+/// @brief This will go through all buckets and write any contained data to disk. Use this if the application is
 /// terminating in an unexpected way.
 presenz_plugin_sdk_EXPORT void PzProcessAllBucketsToFile();
+
+/// @brief For a renderer that has its own buckets (not the PresenZ ones, PzSetPresenZBucket(false)): a region of the rendering
+/// image is done. Only used to tell how far the phase is (the live stream to the PRZRender viewer), call it before flushing the
+/// samples of that region. x1 and y1 are excluded.
+presenz_plugin_sdk_EXPORT void PzReportBucketDone(const int &x0, const int &y0, const int &x1, const int &y1);
 
 //////////////////////////////////////////////////////////////////////////
 

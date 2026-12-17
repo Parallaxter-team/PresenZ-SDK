@@ -15,16 +15,16 @@ var vector_8h =
     [ "NozVecDist_d", "group___n_o_z__vector.html#gaa438b3d5360d97fe6c57cfd22b8def69", null ],
     [ "NozVecDist_d", "group___n_o_z__vector.html#ga49d4383faa6418cf01d60fc31b4c6ebb", null ],
     [ "NozVecDistPlane", "group___n_o_z__vector.html#ga6062efd514228db051c5b84a68a12549", null ],
-    [ "NozVecDot", "group___n_o_z__vector.html#gae3eba8892cd94b531eeb23c3f60ca609", null ],
     [ "NozVecDot", "group___n_o_z__vector.html#ga28a60e393933a7a2d9ea26106d74b8e1", null ],
+    [ "NozVecDot", "group___n_o_z__vector.html#gae3eba8892cd94b531eeb23c3f60ca609", null ],
     [ "NozVecDot_d", "group___n_o_z__vector.html#gae207c16265d8386b1dfcb2e3762d994d", null ],
     [ "NozVecfaceforward", "group___n_o_z__vector.html#gae3ae66ee2d3a382466b9c72e3e5e75a7", null ],
     [ "NozVecIsSmall", "group___n_o_z__vector.html#ga77883b3557eaba4ec6752b0702ba90ee", null ],
-    [ "NozVecLength", "group___n_o_z__vector.html#ga8a56d5e49fefe2e3a0078f458a8f1380", null ],
     [ "NozVecLength", "group___n_o_z__vector.html#ga145b6f75c1c66f24c8c4ab97f9564a55", null ],
+    [ "NozVecLength", "group___n_o_z__vector.html#ga8a56d5e49fefe2e3a0078f458a8f1380", null ],
     [ "NozVecLength_d", "group___n_o_z__vector.html#gaf3485deb6545f5c74462b07fad32ec46", null ],
-    [ "NozVecLerp", "group___n_o_z__vector.html#ga2590ad19847842bd9d8acc51c66012d4", null ],
     [ "NozVecLerp", "group___n_o_z__vector.html#gadca5dfc627948d69a8a18503cf6780f3", null ],
+    [ "NozVecLerp", "group___n_o_z__vector.html#ga2590ad19847842bd9d8acc51c66012d4", null ],
     [ "NozVecNormalize", "group___n_o_z__vector.html#ga19bf5d776ee066f688d5432fe9ce257f", null ],
     [ "NozVecNormalize_d", "group___n_o_z__vector.html#ga65ad63a64481cb39f60f827ab949187c", null ],
     [ "nozVector", "group___n_o_z__vector.html#ga67d23b8a9bee957caefe96759f6b012c", null ],
@@ -35,6 +35,6 @@ var vector_8h =
     [ "operator+", "group___n_o_z__vector.html#ga8556328bef58e748fd6653736e45f927", null ],
     [ "operator-", "group___n_o_z__vector.html#gaac17c90c41668eb144502ebe8d253898", null ],
     [ "operator-", "group___n_o_z__vector.html#gaa8d9e2b92f11ac2e9f76226e9c1f6b45", null ],
-    [ "operator<<", "group___n_o_z__vector.html#ga8e07ebec19ac95f44a86c358c74fe30b", null ],
-    [ "operator<<", "group___n_o_z__vector.html#ga4c11ae625bcb4c4a93a2d0a18d12d344", null ]
+    [ "operator<<", "group___n_o_z__vector.html#ga821855a75875c67803d31650d92bc6e2", null ],
+    [ "operator<<", "group___n_o_z__vector.html#ga9cdbefb2db5b1da4bcdbee1851dab319", null ]
 ];

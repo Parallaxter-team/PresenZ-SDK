@@ -30,7 +30,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">PresenZ SDK
-   &#160;<span id="projectnumber">6.0.0</span>
+   &#160;<span id="projectnumber">7.0.0</span>
    </div>
   </td>
  </tr>
@@ -93,33 +93,33 @@ $(document).ready(function(){initNavTree('group___stateless.html','');});
 </div><!--header-->
 <div class="contents">
 
-<p>Pure cubemap-projection math, independent from any <a class="el" href="group___pz_phase_api.html#ga523b067d9658d48086cb6e5cda28ee0f" title="This is the very first call to PresenZ. ">PzInitPhase()</a>/PzPhaseBegin() context.  
+<p>Pure cubemap-projection math, independent from any <a class="el" href="group___pz_phase_api.html#ga9fe0211db1e401c323e696850b4c4fde" title="This is the very first call to PresenZ. ">PzInitPhase()</a>/PzPhaseBegin() context.  
 <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ga24fb8a43d77a5ba81a7a2f445f05e2ba"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___stateless.html#ga24fb8a43d77a5ba81a7a2f445f05e2ba">PzComputeCamDirectionFromPixelXY</a> (<a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;dir, const int &amp;resX, const int &amp;resY, const int &amp;pixelX, const int &amp;pixelY, const <a class="el" href="namespace_presen_z_1_1_camera_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a83c1d45e6a6bd918a8884402a25c88db">PzProjectionMode</a> &amp;projectionMode=PZ_PROJ_Cubemap)</td></tr>
-<tr class="memdesc:ga24fb8a43d77a5ba81a7a2f445f05e2ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the camera ray direction that a given pixel center maps to on a cubemap-projected image of the given resolution.  <a href="group___stateless.html#ga24fb8a43d77a5ba81a7a2f445f05e2ba">More...</a><br /></td></tr>
-<tr class="separator:ga24fb8a43d77a5ba81a7a2f445f05e2ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga8e96e077c8534eec2b09ba93c6f49dc9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___stateless.html#ga8e96e077c8534eec2b09ba93c6f49dc9">PzComputeCamDirectionFromUV</a> (<a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;dir, const float &amp;origuval, const float &amp;origvval, const int &amp;resX, const int &amp;resY, const <a class="el" href="namespace_presen_z_1_1_camera_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a83c1d45e6a6bd918a8884402a25c88db">PzProjectionMode</a> &amp;projectionMode=PZ_PROJ_Cubemap)</td></tr>
-<tr class="memdesc:ga8e96e077c8534eec2b09ba93c6f49dc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the camera ray direction for an arbitrary (sub-pixel) UV coordinate on a cubemap-projected image, e.g.  <a href="group___stateless.html#ga8e96e077c8534eec2b09ba93c6f49dc9">More...</a><br /></td></tr>
-<tr class="separator:ga8e96e077c8534eec2b09ba93c6f49dc9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gac37b590ac9cf0d7e1af642367006f9ab"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___stateless.html#gac37b590ac9cf0d7e1af642367006f9ab">PzComputeClosestCamDirXY</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;dir, const int &amp;resX, const int &amp;resY, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outDir, int &amp;outPixelX, int &amp;outPixelY, const <a class="el" href="namespace_presen_z_1_1_camera_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a83c1d45e6a6bd918a8884402a25c88db">PzProjectionMode</a> &amp;projectionMode=PZ_PROJ_Cubemap)</td></tr>
-<tr class="memdesc:gac37b590ac9cf0d7e1af642367006f9ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given an arbitrary direction, find the closest pixel center on a cubemap-projected image of the given resolution, and the (re-normalized) direction that pixel center corresponds to.  <a href="group___stateless.html#gac37b590ac9cf0d7e1af642367006f9ab">More...</a><br /></td></tr>
-<tr class="separator:gac37b590ac9cf0d7e1af642367006f9ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad867f7aefa6730aa050560108bdb8b17"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___stateless.html#gad867f7aefa6730aa050560108bdb8b17">PzComputeCamDirectionFromPixelXY</a> (<a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;dir, const int &amp;resX, const int &amp;resY, const int &amp;pixelX, const int &amp;pixelY, const <a class="el" href="namespace_presen_z_1_1_camera_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a83c1d45e6a6bd918a8884402a25c88db">PzProjectionMode</a> &amp;projectionMode=PZ_PROJ_Cubemap)</td></tr>
+<tr class="memdesc:gad867f7aefa6730aa050560108bdb8b17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the camera ray direction that a given pixel center maps to on a cubemap-projected image of the given resolution.  <a href="group___stateless.html#gad867f7aefa6730aa050560108bdb8b17">More...</a><br /></td></tr>
+<tr class="separator:gad867f7aefa6730aa050560108bdb8b17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga5ca054e5e8074a285628794ab9e682d8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___stateless.html#ga5ca054e5e8074a285628794ab9e682d8">PzComputeCamDirectionFromUV</a> (<a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;dir, const float &amp;origuval, const float &amp;origvval, const int &amp;resX, const int &amp;resY, const <a class="el" href="namespace_presen_z_1_1_camera_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a83c1d45e6a6bd918a8884402a25c88db">PzProjectionMode</a> &amp;projectionMode=PZ_PROJ_Cubemap)</td></tr>
+<tr class="memdesc:ga5ca054e5e8074a285628794ab9e682d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the camera ray direction for an arbitrary (sub-pixel) UV coordinate on a cubemap-projected image, e.g.  <a href="group___stateless.html#ga5ca054e5e8074a285628794ab9e682d8">More...</a><br /></td></tr>
+<tr class="separator:ga5ca054e5e8074a285628794ab9e682d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga4f27c7d1c43e1bc896339a6db7b72962"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___stateless.html#ga4f27c7d1c43e1bc896339a6db7b72962">PzComputeClosestCamDirXY</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;dir, const int &amp;resX, const int &amp;resY, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outDir, int &amp;outPixelX, int &amp;outPixelY, const <a class="el" href="namespace_presen_z_1_1_camera_1_1_p_r_e_s_e_n_z___v_e_r_s_i_o_n___n_s.html#a83c1d45e6a6bd918a8884402a25c88db">PzProjectionMode</a> &amp;projectionMode=PZ_PROJ_Cubemap)</td></tr>
+<tr class="memdesc:ga4f27c7d1c43e1bc896339a6db7b72962"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given an arbitrary direction, find the closest pixel center on a cubemap-projected image of the given resolution, and the (re-normalized) direction that pixel center corresponds to.  <a href="group___stateless.html#ga4f27c7d1c43e1bc896339a6db7b72962">More...</a><br /></td></tr>
+<tr class="separator:ga4f27c7d1c43e1bc896339a6db7b72962"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<p>Pure cubemap-projection math, independent from any <a class="el" href="group___pz_phase_api.html#ga523b067d9658d48086cb6e5cda28ee0f" title="This is the very first call to PresenZ. ">PzInitPhase()</a>/PzPhaseBegin() context. </p>
+<p>Pure cubemap-projection math, independent from any <a class="el" href="group___pz_phase_api.html#ga9fe0211db1e401c323e696850b4c4fde" title="This is the very first call to PresenZ. ">PzInitPhase()</a>/PzPhaseBegin() context. </p>
 <p>These helpers only need a target resolution and (optionally) a projection mode: they do not require a <a class="el" href="namespace_presen_z.html">PresenZ</a> <a class="el" href="namespace_presen_z_1_1_phase.html">Phase</a> to have been initialized, and are safe to call from tools that only process <a class="el" href="namespace_presen_z.html">PresenZ</a> point-cloud/geometry data outside of an actual render. </p>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="ga24fb8a43d77a5ba81a7a2f445f05e2ba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga24fb8a43d77a5ba81a7a2f445f05e2ba">&#9670;&nbsp;</a></span>PzComputeCamDirectionFromPixelXY()</h2>
+<a id="gad867f7aefa6730aa050560108bdb8b17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad867f7aefa6730aa050560108bdb8b17">&#9670;&nbsp;</a></span>PzComputeCamDirectionFromPixelXY()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool PresenZ::Camera::v6_0::PzComputeCamDirectionFromPixelXY </td>
+          <td class="memname">bool PresenZ::Camera::v7_0::PzComputeCamDirectionFromPixelXY </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;&#160;</td>
           <td class="paramname"><em>dir</em>, </td>
@@ -163,7 +163,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Compute the camera ray direction that a given pixel center maps to on a cubemap-projected image of the given resolution. </p>
-<p>Stateless equivalent of <a class="el" href="group___pz_camera_api.html#ga630d3e9d76ecd151a8c7a76aa90f17c9" title="Return a ray for a given pixel X/Y coordinate for the current PresenZ phase. ">PzGetCameraRay()</a>, without needing a <a class="el" href="namespace_presen_z.html">PresenZ</a> <a class="el" href="namespace_presen_z_1_1_phase.html">Phase</a> context. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Stateless equivalent of <a class="el" href="group___pz_camera_api.html#gafc80450692abdd00dc6416eb7680c976" title="Return a ray for a given pixel X/Y coordinate for the current PresenZ phase. ">PzGetCameraRay()</a>, without needing a <a class="el" href="namespace_presen_z.html">PresenZ</a> <a class="el" href="namespace_presen_z_1_1_phase.html">Phase</a> context. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[out]</td><td class="paramname">dir</td><td>The resulting camera ray direction (normalized). </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">resX</td><td>Horizontal resolution of the target image. </td></tr>
@@ -178,14 +178,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ga8e96e077c8534eec2b09ba93c6f49dc9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8e96e077c8534eec2b09ba93c6f49dc9">&#9670;&nbsp;</a></span>PzComputeCamDirectionFromUV()</h2>
+<a id="ga5ca054e5e8074a285628794ab9e682d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5ca054e5e8074a285628794ab9e682d8">&#9670;&nbsp;</a></span>PzComputeCamDirectionFromUV()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool PresenZ::Camera::v6_0::PzComputeCamDirectionFromUV </td>
+          <td class="memname">bool PresenZ::Camera::v7_0::PzComputeCamDirectionFromUV </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;&#160;</td>
           <td class="paramname"><em>dir</em>, </td>
@@ -244,14 +244,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="gac37b590ac9cf0d7e1af642367006f9ab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac37b590ac9cf0d7e1af642367006f9ab">&#9670;&nbsp;</a></span>PzComputeClosestCamDirXY()</h2>
+<a id="ga4f27c7d1c43e1bc896339a6db7b72962"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4f27c7d1c43e1bc896339a6db7b72962">&#9670;&nbsp;</a></span>PzComputeClosestCamDirXY()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool PresenZ::Camera::v6_0::PzComputeClosestCamDirXY </td>
+          <td class="memname">bool PresenZ::Camera::v7_0::PzComputeClosestCamDirXY </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;&#160;</td>
           <td class="paramname"><em>dir</em>, </td>
@@ -301,7 +301,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Given an arbitrary direction, find the closest pixel center on a cubemap-projected image of the given resolution, and the (re-normalized) direction that pixel center corresponds to. </p>
-<p>Stateless equivalent of <a class="el" href="group___pz_camera_api.html#ga78d6f53ab5b93bf345da597a62c81056">PzGetClosestCamDirXY()</a>, without needing a <a class="el" href="namespace_presen_z.html">PresenZ</a> <a class="el" href="namespace_presen_z_1_1_phase.html">Phase</a> context (does not use any detection fetch map). </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Stateless equivalent of <a class="el" href="group___pz_camera_api.html#ga218bf6f34b08f378c0a5729bcdbbdfc9">PzGetClosestCamDirXY()</a>, without needing a <a class="el" href="namespace_presen_z.html">PresenZ</a> <a class="el" href="namespace_presen_z_1_1_phase.html">Phase</a> context (does not use any detection fetch map). </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">dir</td><td>The input direction. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">resX</td><td>Horizontal resolution of the target image. </td></tr>

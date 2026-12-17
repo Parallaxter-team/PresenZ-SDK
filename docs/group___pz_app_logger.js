@@ -1,5 +1,20 @@
 var group___pz_app_logger =
 [
+    [ "14.1 Layout", "capi_python.html#autotoc_md90", null ],
+    [ "14.2 The C API", "capi_python.html#autotoc_md91", null ],
+    [ "14.3 The Python binding", "capi_python.html#autotoc_md92", null ],
+    [ "PresenZ 7.0.0", "changelog.html#autotoc_md95", [
+      [ "Upgrade notes", "changelog.html#autotoc_md96", null ],
+      [ "SDK internal changes", "changelog.html#autotoc_md97", null ],
+      [ "Binary API", "changelog.html#autotoc_md98", null ]
+    ] ],
+    [ "PresenZ 6.0.0", "changelog.html#autotoc_md99", [
+      [ "SDK internal changes", "changelog.html#autotoc_md100", null ]
+    ] ],
+    [ "PresenZ 4.1.2", "changelog.html#autotoc_md101", [
+      [ "SDK internal changes", "changelog.html#autotoc_md102", null ],
+      [ "SDK API changes", "changelog.html#autotoc_md103", null ]
+    ] ],
     [ "APPLOGGER", "group___pz_app_logger.html#ga189fa8c90574d3757e39cc2e169895ca", null ],
     [ "APPLOGGER_CLEARPROGRESS", "group___pz_app_logger.html#ga6dd41992f4838b77b8051162f903ccee", null ],
     [ "APPLOGGER_HEADOFF", "group___pz_app_logger.html#ga65accd42548c919bfc66871d4ad7b6c3", null ],
@@ -19,23 +34,23 @@ var group___pz_app_logger =
     [ "progressGetAbortCB", "group___pz_app_logger.html#gaf418f513a908a73467d61d473d7fa6b1", null ],
     [ "progressIncreaseCB", "group___pz_app_logger.html#ga3a6b9f40512f584e0e4f1576f0036d24", null ],
     [ "progressSetTaskNameCB", "group___pz_app_logger.html#ga0c117fd00b690dbf342d2399587c1575", null ],
-    [ "PzGetAbortState", "group___pz_app_logger.html#ga4a674fd1e455206a535846a03ee26d19", null ],
-    [ "PzHeaderEnable", "group___pz_app_logger.html#gaf11a8220c1f7305f8647f254b87fa467", null ],
-    [ "PzIncreaseprogress", "group___pz_app_logger.html#ga9fa8a3a9720da2336f4c5d40db9c690d", null ],
-    [ "PzOutputLogCStr", "group___pz_app_logger.html#ga4f98c98bf1173bd4698a227bceabaca5", null ],
-    [ "PzOutputLogString", "group___pz_app_logger.html#ga1cf97915c1c6819188f085f3b7b3e079", null ],
-    [ "PzProgressTaskName", "group___pz_app_logger.html#gab839f5ef07719c531c90e271a9fb1781", null ],
-    [ "PzResetprogress", "group___pz_app_logger.html#ga2783f3e673b48a145fa261b34d71f360", null ],
-    [ "PzSetCallbackCarriageReturnMode", "group___pz_app_logger.html#gaa4854eda2f578deaffb33e081b5fc398", null ],
+    [ "PzGetAbortState", "group___pz_app_logger.html#ga38d94296f9fd0589aefe28eaf4aa2214", null ],
+    [ "PzHeaderEnable", "group___pz_app_logger.html#ga80fca0b28815def0721d818179bde9f8", null ],
+    [ "PzIncreaseprogress", "group___pz_app_logger.html#ga74136af2a5b56431b1731cdd853ffcef", null ],
+    [ "PzOutputLogCStr", "group___pz_app_logger.html#ga7c52ea9bf501daba41bea9e80c65d6c5", null ],
+    [ "PzOutputLogString", "group___pz_app_logger.html#ga5e6d348a474728c9372ce8876e15c70b", null ],
+    [ "PzProgressTaskName", "group___pz_app_logger.html#gaf1d565f6e306fb1207ef1c59ca4ebef5", null ],
+    [ "PzResetprogress", "group___pz_app_logger.html#ga99579642ff63a0f15ead4e0899eac484", null ],
+    [ "PzSetCallbackCarriageReturnMode", "group___pz_app_logger.html#gac8c63fef9fc9572660e4f47dba69355f", null ],
     [ "PzSetCallBackLogLevel", "group___pz_app_logger.html#gad553edc68869caef27062377dbd1fa3e", null ],
-    [ "PzSetConsole", "group___pz_app_logger.html#ga3ec2ec1cb88fd9a6ea0a115731dd753f", null ],
-    [ "PzSetConsoleLogLevel", "group___pz_app_logger.html#ga2dea96eb273d85efff83dd0bd010b83b", null ],
-    [ "PzSetDateHeader", "group___pz_app_logger.html#ga6a60b77d5b79c3fb2d4d98e36433404f", null ],
-    [ "PzSetDoneProgression", "group___pz_app_logger.html#ga37dfd133ce46aaac3f99df7725429f1c", null ],
-    [ "PzSetFileLogLevel", "group___pz_app_logger.html#ga95f940a9dc2a216303e696e3b11b9f7d", null ],
-    [ "PzSetGetAbortCB", "group___pz_app_logger.html#gaf45c964cff2b94d1178cefc60767f275", null ],
-    [ "PzSetLogLevelHeader", "group___pz_app_logger.html#ga57c6b13b743e34cf547345173a7b8c4a", null ],
-    [ "PzSetPercentCharacter", "group___pz_app_logger.html#ga16945ed23b40f0f4a077b392ab3b2528", null ],
-    [ "PzSetProgressBarCallback", "group___pz_app_logger.html#ga067f668b1af1b8e0b7596eadc8af34c7", null ],
-    [ "PzSetProgressBarType", "group___pz_app_logger.html#ga47dccb155300c8d87d86a3084b5ed685", null ]
+    [ "PzSetConsole", "group___pz_app_logger.html#ga6a68091edaa34ea776f9c5ff94056836", null ],
+    [ "PzSetConsoleLogLevel", "group___pz_app_logger.html#ga78045fccf0940e366229c4e4a91124cb", null ],
+    [ "PzSetDateHeader", "group___pz_app_logger.html#gaaa133273bbd701b8a4693623391ab555", null ],
+    [ "PzSetDoneProgression", "group___pz_app_logger.html#gac64ba60f855caa4850b5a8e714bda399", null ],
+    [ "PzSetFileLogLevel", "group___pz_app_logger.html#gac47277d6372851cb0ea346d90845c25a", null ],
+    [ "PzSetGetAbortCB", "group___pz_app_logger.html#gade374a7927ec0fafa69ffbf27b9b8db2", null ],
+    [ "PzSetLogLevelHeader", "group___pz_app_logger.html#ga9a92d35fbf4d1bac49bc24752c371438", null ],
+    [ "PzSetPercentCharacter", "group___pz_app_logger.html#ga1666e2945e3f4805bee192ccc16f4754", null ],
+    [ "PzSetProgressBarCallback", "group___pz_app_logger.html#ga012ecc843cb2669463877032e40b62bf", null ],
+    [ "PzSetProgressBarType", "group___pz_app_logger.html#ga067a7f98627a12b6946b9989b9cd4751", null ]
 ];

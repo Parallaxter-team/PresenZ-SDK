@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['hair_20and_20animation_0',['Misc.: Hair and Animation',['../hair.html',1,'']]]
+  ['sdk_20changelog',['SDK changelog',['../changelog.html',1,'']]],
+  ['stereoscopic_20images',['Stereoscopic images',['../stereo.html',1,'']]],
+  ['support',['Support',['../support.html',1,'']]]
 ];

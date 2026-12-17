@@ -1,6 +1,6 @@
 var _pz_constants_8h =
 [
-    [ "PzResult", "_pz_constants_8h.html#a9871e0b2a6ac09eac7cd1c57ff0a995c", null ],
+    [ "PzResult", "_pz_constants_8h.html#af686f43a63f4580422c410b3aae3a337", null ],
     [ "AOVType", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fd", [
       [ "BOOL", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fdae663dbb8f8244e122acb5bd6b2c216e1", null ],
       [ "INT", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fdafd5a5f51ce25953f3db2c7e93eb7864a", null ],
@@ -9,8 +9,8 @@ var _pz_constants_8h =
       [ "RGBA", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fdae75845ff0980839032f4a78a0d42753c", null ],
       [ "VEC", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fdacff9b70db3f47a019c78e266909da55c", null ],
       [ "VEC2", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fdab77decd1c62766213f0df1b81b3e9647", null ],
-      [ "CRYPTOMATTE", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fda55a8566382b1368355d717ca85e0b360", null ],
-      [ "CRYPTOMATTE_INTERNAL", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fda29530c44eb4db471e971601ced57c127", null ]
+      [ "CRYPTOMATTE_HASH", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fda0ec312aadd45f89839d719b74fef1612", null ],
+      [ "CRYPTOMATTE_RANK", "_pz_constants_8h.html#add16db84a471b163119fa85bfa9df0fdac41cdf0faf28338dc3b2b63c0e432c17", null ]
     ] ],
     [ "Axis", "_pz_constants_8h.html#ae3996976d8ffb3e58d88f58227473f8e", [
       [ "AxisX", "_pz_constants_8h.html#ae3996976d8ffb3e58d88f58227473f8ea18f7ff70f8b2a0c7663ff2126669c76e", null ],
@@ -21,6 +21,10 @@ var _pz_constants_8h =
       [ "CR_NoCarriageReturn", "_pz_constants_8h.html#a09c183db9d6f5f4e369cab8b6a566a92a4794744b59a0b9c9ee7267cd770f03fb", null ],
       [ "CR_CarriageReturnNeeded", "_pz_constants_8h.html#a09c183db9d6f5f4e369cab8b6a566a92ac23b0c4a0d4b94e1ec6250099b9d0ece", null ],
       [ "CR_Ignore", "_pz_constants_8h.html#a09c183db9d6f5f4e369cab8b6a566a92ac3821cc05f5194322dc14dd151abfaa2", null ]
+    ] ],
+    [ "CubemapProjectionMode", "_pz_constants_8h.html#a5173dd1a9d71b3b0b95174749892eaac", [
+      [ "PRZ_Cubemap", "_pz_constants_8h.html#a5173dd1a9d71b3b0b95174749892eaaca0a336187cc038131001d5b47ffce6942", null ],
+      [ "PRZ_HomogeneousCubemap", "_pz_constants_8h.html#a5173dd1a9d71b3b0b95174749892eaaca5c10f57f5cc1382e74d1660b6b6964d9", null ]
     ] ],
     [ "DetectionRTFiltering", "_pz_constants_8h.html#a02c989de471ab67092a644aa9faf56df", [
       [ "no_filter", "_pz_constants_8h.html#a02c989de471ab67092a644aa9faf56dfa8fe5bd5f2bb9105b5cfc36b806d31213", null ],
@@ -73,6 +77,11 @@ var _pz_constants_8h =
       [ "PT_horizontal", "_pz_constants_8h.html#a797e8f0ee9ab4aad21b8a9ea23c5f457a4f0a6ba6e309e3fb8dc9bf26cf975820", null ],
       [ "PT_vertical", "_pz_constants_8h.html#a797e8f0ee9ab4aad21b8a9ea23c5f457acf64a7a93c17e0fb483f1256a33e13f9", null ],
       [ "PT_callback", "_pz_constants_8h.html#a797e8f0ee9ab4aad21b8a9ea23c5f457acaf60b4e231ce8756cb9b57c064a3a95", null ]
+    ] ],
+    [ "PzProjectionMode", "_pz_constants_8h.html#a83c1d45e6a6bd918a8884402a25c88db", [
+      [ "PZ_PROJ_EcoSpherical", "_pz_constants_8h.html#a83c1d45e6a6bd918a8884402a25c88dba88de89d342fa22ace866c175da9f0929", null ],
+      [ "PZ_PROJ_Cubemap", "_pz_constants_8h.html#a83c1d45e6a6bd918a8884402a25c88dba9d0e913be51795c0c9fe5b11dc33e825", null ],
+      [ "PZ_PROJ_HomogeneousCubemap", "_pz_constants_8h.html#a83c1d45e6a6bd918a8884402a25c88dba5e646ee7883fa55eb8781c4fe936ec1f", null ]
     ] ],
     [ "PzResult", "_pz_constants_8h.html#abedd46054ca64684c9af1a67f09dee43", [
       [ "PZ_OK", "_pz_constants_8h.html#abedd46054ca64684c9af1a67f09dee43aa2e0061c6770295ad23b568d4cec1d83", null ],

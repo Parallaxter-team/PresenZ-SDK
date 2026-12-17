@@ -321,6 +321,68 @@ namespace PRESENZ_VERSION_NS {
     presenz_plugin_sdk_EXPORT
         PzResult PzReassignStorage(PzRenderSamplesStorage* storage, uint32_t px, uint32_t py);
 
+        /// Creates `count` storages at once, that share one block of memory with room for `samplesPerStorage` samples each (and
+        /// their AOVs): adding a sample then allocates nothing, and nothing is freed when a storage is reused with
+        /// PzReassignStorage. The pixel of each storage is set with PzReassignStorage. A storage that gets more samples than it
+        /// has room for keeps working (it leaves the shared block for the heap), so the room is a speed, not a limit.
+        /// Destroy the storages one by one with PzDestroyStorage: the block is freed with the last one.
+    presenz_plugin_sdk_EXPORT
+        PzResult PzCreateStorageGroup(PzRenderSamplesStorage** outStorages, uint32_t count, uint32_t samplesPerStorage);
+
+    /**
+     * @brief The memory the render samples of one pixel can take, in bytes: what a pixel of PzCreateStorageGroup holds when
+     * all its samples are in, its storage, and one filtered sample of the pixel (PzFilterRenderSampleWithScratch) with its AOVs.
+     *
+     * Batch merge (the default): samplesPerPixel samples, their AOV tables and their AOVs (packed, the float ones as half
+     * floats). It grows with the samples per pixel and with the AOVs.
+     * Streaming merge (PzSetStreamingSamplesMerge): the running state of the pixel and the most clusters it can hold, with
+     * their AOV sums. It does not grow with the samples per pixel. The hair pixels keep their samples as in the batch merge
+     * and are counted as streaming ones. With an AOV type the streaming merge does not know, the storages are the batch ones
+     * (as PzCreateStorageGroup makes them), and so is the count.
+     *
+     * The AOVs and the merge change the result: call it once every AOV of the render is registered
+     * (PzRenderPhaseRegisterAov) and PzSetStreamingSamplesMerge is set. Only the render phase has render samples.
+     *
+     * @param[in] samplesPerPixel  The samples a pixel gets (the most of them, with adaptive sampling).
+     * @return The bytes of a pixel, 0 if samplesPerPixel is 0.
+     */
+    presenz_plugin_sdk_EXPORT
+        size_t PzGetRenderSamplesBytesPerPixel(uint32_t samplesPerPixel);
+
+    /**
+     * @brief The largest square tile whose render samples fit in a memory budget: a renderer that renders a block tile by tile
+     * (the samples of a tile are filtered with PzFilterRenderSampleWithScratch, and their storages reused for the next tile)
+     * keeps the memory of the render samples under the budget with tiles of this size, whatever the samples per pixel and the
+     * AOVs.
+     *
+     * The tile is counted as if every pixel of it had samples (PzGetRenderSamplesBytesPerPixel for each): a pixel without a
+     * plaque gets none, so a tile mostly uses less. The budget is the render samples only: not the scene, not the renderer,
+     * not the tables of the SDK (plaques, detection), that do not depend on the tile.
+     *
+     * As PzGetRenderSamplesBytesPerPixel: call it once every AOV is registered and the merge is chosen.
+     *
+     * A budget that is more than the memory available right now (MemAvailable on Linux, the available physical memory on
+     * Windows) is reported with a warning. It is kept as it is (the memory may be freed by the time the tiles render), or,
+     * with fitToAvailableMemory, brought down to 80% of the memory available (the rest for what the render allocates
+     * meanwhile): the safest tile that fits. On or off, the warning gives the memory available.
+     *
+     * In any case an info message gives the tile and the memory it was made for (the budget, or the safe part of the memory
+     * available), and the bytes of a pixel; a warning when not even a sideMultiple x sideMultiple tile fits.
+     *
+     * @param[in] memoryGB              The memory the render samples can use, in GiB (2^30 bytes).
+     * @param[in] samplesPerPixel       The samples a pixel gets (the most of them, with adaptive sampling).
+     * @param[in] sideMultiple          The sides the renderer can render a tile with come in steps of it: the side returned is
+     *                                  rounded down to a multiple of it, so the tile the renderer renders is still in the
+     *                                  budget. 1 (or 0) for a renderer that renders a region of any size (Arnold's region,
+     *                                  Cycles...); the bucket size for one whose regions are whole buckets (32 for RenderMan
+     *                                  XPU, whose tiles are regions of its scheduler).
+     * @param[in] fitToAvailableMemory  A budget over the memory available is brought down to 80% of it.
+     * @return The side of the tile in pixels, 0 if not even a tile of sideMultiple x sideMultiple pixels fits (or samplesPerPixel is 0).
+     */
+    presenz_plugin_sdk_EXPORT
+        uint32_t PzGetBestRenderTileSize(double memoryGB, uint32_t samplesPerPixel, uint32_t sideMultiple = 1,
+                                         bool fitToAvailableMemory = false);
+
     /**
      * @brief Destroys a storage and frees all owned samples.
      *
@@ -476,6 +538,13 @@ namespace PRESENZ_VERSION_NS {
     /// @param[in] data pointer to raw data containing the AOV value for the point registered
     /// @param[in] name the name that was used to register the AOV during phase's initialization
     presenz_plugin_sdk_EXPORT PzResult PzAddSampleAov(PzRenderSampleBuilder* sb, const void* data, const std::string& name);
+
+    /// @brief Add your own custom type of data by its index, without looking it up: for the loop over the samples.
+    /// @param[in] sb Sample that will be updated
+    /// @param[in] data the AOV value, in the member of its type (b: BOOL, d: INT, f: FLOAT, v2: VEC2, v3: RGB and VEC, v4: RGBA)
+    /// @param[in] index the index of the AOV, 0 to PzRenderPhaseGetNumAov() - 1 (the index of PzGetAOVInfo)
+    /// @return PZ_ERR_INVALID_ARGUMENT if the index is not one of the AOVs of the phase
+    presenz_plugin_sdk_EXPORT PzResult PzSetSampleAovAt(PzRenderSampleBuilder* sb, const AOVData& data, size_t index);
     //////////////////////////////////////////////////////////////////////////
 
     /// @brief Set the sample position. Use geometric normal (raw geometry normal) instead of shaded normal (with soften / bump / normal map applied) for better result.
@@ -580,6 +649,21 @@ namespace PRESENZ_VERSION_NS {
         PzRenderSamplesStorage* storage,
         PzFilteredCallback cb,
         void* user_data);
+
+    /// The working memory of PzFilterRenderSample. Filtering a pixel needs a few tables as big as its number of samples:
+    /// allocating them for each pixel makes the threads that filter a tile wait for each other in the allocator.
+    /// Create one scratch for each thread that filters (never share it between two threads at the same time), and give it
+    /// to PzFilterRenderSampleWithScratch for every pixel: its memory is kept from one pixel to the next.
+    typedef struct PzFilterScratch PzFilterScratch;
+    presenz_plugin_sdk_EXPORT PzResult PzCreateFilterScratch(PzFilterScratch** outScratch);
+    presenz_plugin_sdk_EXPORT PzResult PzDestroyFilterScratch(PzFilterScratch* scratch);
+
+    /// Same as PzFilterRenderSample, with the working memory of the caller (null: allocated for the call).
+    presenz_plugin_sdk_EXPORT void PzFilterRenderSampleWithScratch(
+        PzRenderSamplesStorage* storage,
+        PzFilteredCallback cb,
+        void* user_data,
+        PzFilterScratch* scratch);
 
 
     /// @brief Get the ZDepth of a detected sampple.

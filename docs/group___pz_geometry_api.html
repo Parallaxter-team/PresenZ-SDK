@@ -30,7 +30,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">PresenZ SDK
-   &#160;<span id="projectnumber">6.0.0</span>
+   &#160;<span id="projectnumber">7.0.0</span>
    </div>
   </td>
  </tr>
@@ -87,6 +87,7 @@ $(document).ready(function(){initNavTree('group___pz_geometry_api.html','');});
 
 <div class="header">
   <div class="summary">
+<a href="#namespaces">Namespaces</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle">
 <div class="title">Stateless geometry helpers</div>  </div>
@@ -96,39 +97,50 @@ $(document).ready(function(){initNavTree('group___pz_geometry_api.html','');});
 <p>Plane-fitting, cluster-normal-variance and Jenks-split helpers used when merging/aggregating scan samples that landed on the same ray/cluster.  
 <a href="#details">More...</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:namespace_presen_z_1_1_underscan_1_1v7__0"><td class="memItemLeft" align="right" valign="top"> &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_presen_z_1_1_underscan_1_1v7__0.html">PresenZ::Underscan::v7_0</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ga4d9d32b0a0eac3cc531840bf237944c1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#ga4d9d32b0a0eac3cc531840bf237944c1">PzGetPlaneIntersect</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;planePoint, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;planeNormal, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;linePoint, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;lineDir, float epsilon=1e-6f)</td></tr>
-<tr class="memdesc:ga4d9d32b0a0eac3cc531840bf237944c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Intersect a line with a plane.  <a href="group___pz_geometry_api.html#ga4d9d32b0a0eac3cc531840bf237944c1">More...</a><br /></td></tr>
-<tr class="separator:ga4d9d32b0a0eac3cc531840bf237944c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga3a61e6b7f5249bb1db4e17b3191a7173"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#ga3a61e6b7f5249bb1db4e17b3191a7173">PzFitPlaneFromPoints</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> *positions, int count, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outPlanePoint, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outPlaneNormal)</td></tr>
-<tr class="memdesc:ga3a61e6b7f5249bb1db4e17b3191a7173"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fit a plane to a set of points via covariance analysis.  <a href="group___pz_geometry_api.html#ga3a61e6b7f5249bb1db4e17b3191a7173">More...</a><br /></td></tr>
-<tr class="separator:ga3a61e6b7f5249bb1db4e17b3191a7173"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gadf61929f424e3ed009774c061c26b569"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#gadf61929f424e3ed009774c061c26b569">PzFitAndValidatePlane</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> *positions, int count, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;cameraPosition, int resolutionX, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outPlaneNormal, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outPlanePoint)</td></tr>
-<tr class="memdesc:gadf61929f424e3ed009774c061c26b569"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fit a plane to a set of points (see PzFitPlaneFromPoints), then validate that every point actually lies close to its own camera-ray projection onto that plane.  <a href="group___pz_geometry_api.html#gadf61929f424e3ed009774c061c26b569">More...</a><br /></td></tr>
-<tr class="separator:gadf61929f424e3ed009774c061c26b569"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga66b7a126d2886e9b6eb313a21d6eb2fd"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#ga66b7a126d2886e9b6eb313a21d6eb2fd">PzComputeClusterNormalVariance</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> *normals, int count, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;averageNormal)</td></tr>
-<tr class="memdesc:ga66b7a126d2886e9b6eb313a21d6eb2fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute how much a set of normals deviates from their average, as a measure of how flat a cluster of samples is (low variance means that the cluster is well described by its normal).  <a href="group___pz_geometry_api.html#ga66b7a126d2886e9b6eb313a21d6eb2fd">More...</a><br /></td></tr>
-<tr class="separator:ga66b7a126d2886e9b6eb313a21d6eb2fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gad777ed53f6f9b70e215acfbdcf4bb583"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#gad777ed53f6f9b70e215acfbdcf4bb583">PzCheckProximityStrict</a> (float zMin, float zMax, float factor, float deltaPov, float tanPiRes)</td></tr>
-<tr class="memdesc:gad777ed53f6f9b70e215acfbdcf4bb583"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stricter variant of PzCheckProximity, parameterized by an explicit factor: used to validate that a plane fit's projected distance is not significantly farther than the point's raw depth i.e.  <a href="group___pz_geometry_api.html#gad777ed53f6f9b70e215acfbdcf4bb583">More...</a><br /></td></tr>
-<tr class="separator:gad777ed53f6f9b70e215acfbdcf4bb583"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga965eaeb0aff2d20d931bd7ed873ff7e9"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#ga965eaeb0aff2d20d931bd7ed873ff7e9">PzJenksBestSplit</a> (const float *values, int count)</td></tr>
-<tr class="memdesc:ga965eaeb0aff2d20d931bd7ed873ff7e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the best 2-group split point of a sorted list of values, using the O(n) prefix-sum Jenks natural-breaks algorithm.  <a href="group___pz_geometry_api.html#ga965eaeb0aff2d20d931bd7ed873ff7e9">More...</a><br /></td></tr>
-<tr class="separator:ga965eaeb0aff2d20d931bd7ed873ff7e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaf4b01630dcd815be05f979bc3fd194b0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#gaf4b01630dcd815be05f979bc3fd194b0">PzGetPlaneIntersect</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;planePoint, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;planeNormal, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;linePoint, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;lineDir, float epsilon=1e-6f)</td></tr>
+<tr class="memdesc:gaf4b01630dcd815be05f979bc3fd194b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Intersect a line with a plane.  <a href="group___pz_geometry_api.html#gaf4b01630dcd815be05f979bc3fd194b0">More...</a><br /></td></tr>
+<tr class="separator:gaf4b01630dcd815be05f979bc3fd194b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaf1dc4035b5c9c73beba5738800539f0e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#gaf1dc4035b5c9c73beba5738800539f0e">PzFitPlaneFromPoints</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> *positions, int count, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outPlanePoint, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outPlaneNormal)</td></tr>
+<tr class="memdesc:gaf1dc4035b5c9c73beba5738800539f0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fit a plane to a set of points via covariance analysis.  <a href="group___pz_geometry_api.html#gaf1dc4035b5c9c73beba5738800539f0e">More...</a><br /></td></tr>
+<tr class="separator:gaf1dc4035b5c9c73beba5738800539f0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga94b77c2500ed8b06347a9a66758633a0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#ga94b77c2500ed8b06347a9a66758633a0">PzFitAndValidatePlane</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> *positions, int count, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;cameraPosition, int resolutionX, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outPlaneNormal, <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;outPlanePoint)</td></tr>
+<tr class="memdesc:ga94b77c2500ed8b06347a9a66758633a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fit a plane to a set of points (see PzFitPlaneFromPoints), then validate that every point actually lies close to its own camera-ray projection onto that plane.  <a href="group___pz_geometry_api.html#ga94b77c2500ed8b06347a9a66758633a0">More...</a><br /></td></tr>
+<tr class="separator:ga94b77c2500ed8b06347a9a66758633a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaa2c3759505fb088a128ec28c60841f38"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#gaa2c3759505fb088a128ec28c60841f38">PzComputeClusterNormalVariance</a> (const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> *normals, int count, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;averageNormal)</td></tr>
+<tr class="memdesc:gaa2c3759505fb088a128ec28c60841f38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute how much a set of normals deviates from their average, as a measure of how flat a cluster of samples is (low variance means that the cluster is well described by its normal).  <a href="group___pz_geometry_api.html#gaa2c3759505fb088a128ec28c60841f38">More...</a><br /></td></tr>
+<tr class="separator:gaa2c3759505fb088a128ec28c60841f38"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga4317134507cc3417525f57e51b6af3ac"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#ga4317134507cc3417525f57e51b6af3ac">PzCheckProximityStrict</a> (float zMin, float zMax, float factor, float deltaPov, float tanPiRes)</td></tr>
+<tr class="memdesc:ga4317134507cc3417525f57e51b6af3ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stricter variant of PzCheckProximity, parameterized by an explicit factor: used to validate that a plane fit's projected distance is not significantly farther than the point's raw depth i.e.  <a href="group___pz_geometry_api.html#ga4317134507cc3417525f57e51b6af3ac">More...</a><br /></td></tr>
+<tr class="separator:ga4317134507cc3417525f57e51b6af3ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga4414fb259d1bc6904a620d2ff97dc59e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#ga4414fb259d1bc6904a620d2ff97dc59e">PzJenksBestSplit</a> (const float *values, int count)</td></tr>
+<tr class="memdesc:ga4414fb259d1bc6904a620d2ff97dc59e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find the best 2-group split point of a sorted list of values, using the O(n) prefix-sum Jenks natural-breaks algorithm.  <a href="group___pz_geometry_api.html#ga4414fb259d1bc6904a620d2ff97dc59e">More...</a><br /></td></tr>
+<tr class="separator:ga4414fb259d1bc6904a620d2ff97dc59e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gabe936c1726ff7d7213e694a9d0665010"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#gabe936c1726ff7d7213e694a9d0665010">PzGetUnderscanLvl</a> (const <a class="el" href="struct_noz_point.html">NozPoint</a> &amp;zovScale, const <a class="el" href="struct_noz_point.html">NozPoint</a> &amp;cameraPosition, const int32_t *underscanFactors, int32_t underscanCount, const int projectionMode, const int resolutionX, const int resolutionY, const int posx, const int posy, const float z, const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;normal, const float minDistToSurface, const float angleMult, float &amp;underscanInflationFactor)</td></tr>
+<tr class="memdesc:gabe936c1726ff7d7213e694a9d0665010"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the appropriate underscan level for a point based on the camera position, surface geometry, resolution, and underscan settings.  <a href="group___pz_geometry_api.html#gabe936c1726ff7d7213e694a9d0665010">More...</a><br /></td></tr>
+<tr class="separator:gabe936c1726ff7d7213e694a9d0665010"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga9aa9e56c3af9b568107c7e339db8c0ae"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_noz_point.html">NozPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group___pz_geometry_api.html#ga9aa9e56c3af9b568107c7e339db8c0ae">PzGetUnderscanPointOrigin</a> (const <a class="el" href="struct_noz_point.html">NozPoint</a> &amp;zovScale, const <a class="el" href="struct_noz_point.html">NozPoint</a> &amp;pzPt, const float minDistToSurface)</td></tr>
+<tr class="memdesc:ga9aa9e56c3af9b568107c7e339db8c0ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes an underscan point origin by moving from the origin toward a point while keeping the result inside the ZOV bounding box.  <a href="group___pz_geometry_api.html#ga9aa9e56c3af9b568107c7e339db8c0ae">More...</a><br /></td></tr>
+<tr class="separator:ga9aa9e56c3af9b568107c7e339db8c0ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <p>Plane-fitting, cluster-normal-variance and Jenks-split helpers used when merging/aggregating scan samples that landed on the same ray/cluster. </p>
 <p>All stateless: no <a class="el" href="namespace_presen_z.html">PresenZ</a> <a class="el" href="namespace_presen_z_1_1_phase.html">Phase</a> context is required. </p>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="gad777ed53f6f9b70e215acfbdcf4bb583"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad777ed53f6f9b70e215acfbdcf4bb583">&#9670;&nbsp;</a></span>PzCheckProximityStrict()</h2>
+<a id="ga4317134507cc3417525f57e51b6af3ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4317134507cc3417525f57e51b6af3ac">&#9670;&nbsp;</a></span>PzCheckProximityStrict()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool PresenZ::Geometry::v6_0::PzCheckProximityStrict </td>
+          <td class="memname">bool PresenZ::Geometry::v7_0::PzCheckProximityStrict </td>
           <td>(</td>
           <td class="paramtype">float&#160;</td>
           <td class="paramname"><em>zMin</em>, </td>
@@ -180,14 +192,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ga66b7a126d2886e9b6eb313a21d6eb2fd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga66b7a126d2886e9b6eb313a21d6eb2fd">&#9670;&nbsp;</a></span>PzComputeClusterNormalVariance()</h2>
+<a id="gaa2c3759505fb088a128ec28c60841f38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa2c3759505fb088a128ec28c60841f38">&#9670;&nbsp;</a></span>PzComputeClusterNormalVariance()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float PresenZ::Geometry::v6_0::PzComputeClusterNormalVariance </td>
+          <td class="memname">float PresenZ::Geometry::v7_0::PzComputeClusterNormalVariance </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> *&#160;</td>
           <td class="paramname"><em>normals</em>, </td>
@@ -225,14 +237,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="gadf61929f424e3ed009774c061c26b569"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gadf61929f424e3ed009774c061c26b569">&#9670;&nbsp;</a></span>PzFitAndValidatePlane()</h2>
+<a id="ga94b77c2500ed8b06347a9a66758633a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga94b77c2500ed8b06347a9a66758633a0">&#9670;&nbsp;</a></span>PzFitAndValidatePlane()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool PresenZ::Geometry::v6_0::PzFitAndValidatePlane </td>
+          <td class="memname">bool PresenZ::Geometry::v7_0::PzFitAndValidatePlane </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> *&#160;</td>
           <td class="paramname"><em>positions</em>, </td>
@@ -291,14 +303,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ga3a61e6b7f5249bb1db4e17b3191a7173"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3a61e6b7f5249bb1db4e17b3191a7173">&#9670;&nbsp;</a></span>PzFitPlaneFromPoints()</h2>
+<a id="gaf1dc4035b5c9c73beba5738800539f0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf1dc4035b5c9c73beba5738800539f0e">&#9670;&nbsp;</a></span>PzFitPlaneFromPoints()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool PresenZ::Geometry::v6_0::PzFitPlaneFromPoints </td>
+          <td class="memname">bool PresenZ::Geometry::v7_0::PzFitPlaneFromPoints </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> *&#160;</td>
           <td class="paramname"><em>positions</em>, </td>
@@ -343,14 +355,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ga4d9d32b0a0eac3cc531840bf237944c1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4d9d32b0a0eac3cc531840bf237944c1">&#9670;&nbsp;</a></span>PzGetPlaneIntersect()</h2>
+<a id="gaf4b01630dcd815be05f979bc3fd194b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf4b01630dcd815be05f979bc3fd194b0">&#9670;&nbsp;</a></span>PzGetPlaneIntersect()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> PresenZ::Geometry::v6_0::PzGetPlaneIntersect </td>
+          <td class="memname"><a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> PresenZ::Geometry::v7_0::PzGetPlaneIntersect </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;&#160;</td>
           <td class="paramname"><em>planePoint</em>, </td>
@@ -402,14 +414,181 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ga965eaeb0aff2d20d931bd7ed873ff7e9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga965eaeb0aff2d20d931bd7ed873ff7e9">&#9670;&nbsp;</a></span>PzJenksBestSplit()</h2>
+<a id="gabe936c1726ff7d7213e694a9d0665010"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabe936c1726ff7d7213e694a9d0665010">&#9670;&nbsp;</a></span>PzGetUnderscanLvl()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int PresenZ::Geometry::v6_0::PzJenksBestSplit </td>
+          <td class="memname">uint32_t PresenZ::Underscan::v7_0::PzGetUnderscanLvl </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_noz_point.html">NozPoint</a> &amp;&#160;</td>
+          <td class="paramname"><em>zovScale</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_noz_point.html">NozPoint</a> &amp;&#160;</td>
+          <td class="paramname"><em>cameraPosition</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int32_t *&#160;</td>
+          <td class="paramname"><em>underscanFactors</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32_t&#160;</td>
+          <td class="paramname"><em>underscanCount</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>projectionMode</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>resolutionX</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>resolutionY</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>posx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int&#160;</td>
+          <td class="paramname"><em>posy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>z</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group___n_o_z__vector.html#ga347d85f3e636cf273a47949aa0613a8f">NozVector</a> &amp;&#160;</td>
+          <td class="paramname"><em>normal</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>minDistToSurface</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>angleMult</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;&#160;</td>
+          <td class="paramname"><em>underscanInflationFactor</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Determines the appropriate underscan level for a point based on the camera position, surface geometry, resolution, and underscan settings. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">zovScale</td><td>zov scale factors. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">cameraPosition</td><td><a class="el" href="namespace_presen_z_1_1_camera.html">Camera</a> position in world space. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">underscanFactors</td><td><a class="el" href="namespace_presen_z_1_1_underscan.html">Underscan</a> subdivision factors used to select the level. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">underscanCount</td><td>Number of entries in underscanFactors. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">projectionMode</td><td><a class="el" href="namespace_presen_z_1_1_camera.html">Camera</a> projection mode. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">resolutionX</td><td>Horizontal image resolution. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">resolutionY</td><td>Vertical image resolution. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">posx</td><td>Pixel X coordinate. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">posy</td><td>Pixel Y coordinate. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">z</td><td>Depth of the point relative to the camera. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">normal</td><td>Surface normal at the point. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">minDistToSurface</td><td>Minimum allowed distance to the surface. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">angleMult</td><td>Multiplier applied by dividing the underscan level selection thresholds; it does not affect underscanInflationFactor. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">underscanInflationFactor</td><td>Ratio between the base underscan cone and the constrained cone/ellipse, excluding angleMult. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The selected underscan level. </dd></dl>
+
+</div>
+</div>
+<a id="ga9aa9e56c3af9b568107c7e339db8c0ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9aa9e56c3af9b568107c7e339db8c0ae">&#9670;&nbsp;</a></span>PzGetUnderscanPointOrigin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_noz_point.html">NozPoint</a> PresenZ::Underscan::v7_0::PzGetUnderscanPointOrigin </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_noz_point.html">NozPoint</a> &amp;&#160;</td>
+          <td class="paramname"><em>zovScale</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_noz_point.html">NozPoint</a> &amp;&#160;</td>
+          <td class="paramname"><em>pzPt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const float&#160;</td>
+          <td class="paramname"><em>minDistToSurface</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes an underscan point origin by moving from the origin toward a point while keeping the result inside the ZOV bounding box. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">zovScale</td><td>ZOV scale factors defining the bounding box. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">pzPt</td><td>Position of the point in the coordinate space of the ZOV. Defines the ray direction from the origin toward the point. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">minDistToSurface</td><td>Minimum distance to maintain from the point along the ray toward the origin. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The computed underscan point origin, clamped to the ZOV bounding box along the ray from the origin toward pzPt. </dd></dl>
+
+</div>
+</div>
+<a id="ga4414fb259d1bc6904a620d2ff97dc59e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4414fb259d1bc6904a620d2ff97dc59e">&#9670;&nbsp;</a></span>PzJenksBestSplit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int PresenZ::Geometry::v7_0::PzJenksBestSplit </td>
           <td>(</td>
           <td class="paramtype">const float *&#160;</td>
           <td class="paramname"><em>values</em>, </td>
